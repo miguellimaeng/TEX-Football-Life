@@ -1,0 +1,19 @@
+{
+  "name": "TEX Football Life",
+  "short_name": "TEX Football",
+  "description": "Simulador de carreira no futebol",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080f1b",
+  "theme_color": "#080f1b",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "tex-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
