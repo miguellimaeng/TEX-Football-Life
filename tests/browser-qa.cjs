@@ -8,4 +8,52 @@ const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://loc
 (async()=>{fs.mkdirSync('qa-screens',{recursive:true});await new Promise(r=>server.listen(0,'127.0.0.1',r));const browser=await chromium.launch({headless:true});const page=await browser.newPage({viewport:{width:1440,height:1000}});const errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());page.setDefaultTimeout(12000);const shot=async n=>{await page.evaluate(()=>window.scrollTo(0,0));await page.waitForTimeout(350);await page.screenshot({path:'qa-screens/'+n+'.png',fullPage:true})};try{await page.goto('http://127.0.0.1:'+server.address().port);await page.waitForFunction(()=>window.TEX_ALL_DATA_READY===true);await page.locator('#theme135').selectOption('stadium');await shot('01-home');await page.locator('#modeCoach').click();await page.locator('#managerLeagueSelect').selectOption('BR-1');await page.locator('#managerClubSelect').selectOption('Botafogo');await page.locator('#startNewManagement').click();assert.equal(await page.evaluate(()=>management.club),'Botafogo');await shot('02-central');await page.locator('[data-manager="team"]').click();await shot('03-tactics');await page.locator('[data-manager="market"]').click();await shot('04-market');await page.locator('[data-market133="search"]').click();await page.locator('#marketScout133').click();await shot('05-search');
 const deal=await page.evaluate(()=>{const m=management,p=marketCatalog133(m,'','ATA',30,m.budget*.4)[0];if(!p)throw Error('No transfer candidate');const d=newDeal133(m,p,candidateValue133(p));if(!d||!bid133(m,d,d.ask)||d.status!=='contract')throw Error('Bid failed');d.installments136=4;d.bonus136=true;d.sellOn136=true;const before=m.budget;const terms=payment136(d);const salary=Math.ceil(d.desired*1.3);if(!signDeal133(m,d,salary,3))throw Error('Sign failed');if(m.budget!==before-terms.upfront-salary)throw Error('Cash');drawManage();return{fee:d.fee,deferred:terms.deferred}});assert.ok(deal.deferred>0);await page.locator('[data-market133="deals"]').click();await shot('09-negotiations');await page.locator('[data-manager="overview"]').click();await page.getByText('Jogar partida interativa',{exact:true}).click();await page.getByText('Avançar 10 minutos',{exact:true}).click();assert.equal(await page.evaluate(()=>management.live.minute),10);assert.equal(await page.locator('.ball135').count(),1);await shot('06-match');await page.getByText('Simular até o fim',{exact:true}).click();assert.equal(await page.evaluate(()=>management.round),1);assert.equal(await page.evaluate(()=>management.lastMatch.detail135.segments),9);await page.locator('[data-manager="finance"]').click();await shot('07-finance');await page.setViewportSize({width:390,height:844});for(const tab of ['overview','team','market','finance','cups','career','history']){await page.locator('[data-manager="'+tab+'"]').click();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'mobile overflow '+tab)}await page.locator('[data-manager="overview"]').click();await shot('08-mobile');
 await page.setViewportSize({width:1440,height:1000});
-await page.locator('#managerMenu').click();await page.locator('#modeAgent137').click();await page.getByText('Representar atleta',{exact:true}).first().click();await page.getByText('Contratar olheiro • R$ 50 mil',{exact:true}).click();assert.equal(await page.evaluate(()=>standaloneAgency137.scouts137),1);assert.equal(await page.evaluate(()=>standaloneAgency137.clients.length),1);await shot('10-agency');await page.locator('#agencyBack137').click();await page.locator('#modePlayer').click();await page.locator('#create button').first().click();await page.waitForFunction(()=>!document.getElementById('career').hidden);await shot('11-player');assert.ok(await page.evaluate(()=>s.age===16));await page.locator('#new').click();await page.locator('#manageStart').click();assert.equal(await page.evaluate(()=>management.club),'Botafogo');await page.locator('#role').selectOption('president');await page.locator('[data-manager="finance"]').click();await shot('12-president');assert.deepEqual(errors,[]);console.log('PASS actual browser: home, career setup, 7 tabs, purchase with installments, interactive 2D match, 9 segments, mobile layout, agency, player and president');}finally{await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});
+await page.locator('#managerMenu').click();await page.locator('#modeAgent137').click();await page.getByText('Representar atleta',{exact:true}).first().click();await page.getByText('Contratar olheiro • R$ 50 mil',{exact:true}).click();assert.equal(await page.evaluate(()=>standaloneAgency137.scouts137),1);assert.equal(await page.evaluate(()=>standaloneAgency137.clients.length),1);await shot('10-agency');await page.locator('#agencyBack137').click();await page.locator('#modePlayer').click();await page.locator('#create button').first().click();await page.waitForFunction(()=>!document.getElementById('career').hidden);await shot('11-player');assert.ok(await page.evaluate(()=>s.age===16));await page.locator('#new').click();await page.locator('#manageStart').click();assert.equal(await page.evaluate(()=>management.club),'Botafogo');await page.locator('#role').selectOption('president');await page.locator('[data-manager="finance"]').click();await shot('12-president');
+await page.locator('#role').selectOption('coach');
+await page.locator('[data-manager="career"]').click();
+const prior=await page.evaluate(()=>({year:management.year,round:management.round,club:management.club,table:JSON.stringify(management.league),dismissals:management.dismissals}));
+await page.getByRole('button',{name:'Pedir demissão',exact:true}).click();
+assert.equal(await page.evaluate(()=>management.resigned138&&management.dismissed),true);
+assert.equal(await page.evaluate(()=>management.dismissals),prior.dismissals);
+assert.equal(await page.evaluate(()=>management.jobOffers.length),3);
+await shot('13-coach-resignation');
+await page.getByRole('button',{name:'Assumir clube',exact:true}).first().click();
+assert.equal(await page.evaluate(()=>management.round),prior.round);
+assert.equal(await page.evaluate(()=>management.year),prior.year);
+assert.equal(await page.evaluate(()=>JSON.stringify(management.league)),prior.table);
+assert.notEqual(await page.evaluate(()=>management.club),prior.club);
+assert.equal(await page.evaluate(()=>management.voluntaryExits138.length),1);
+await page.locator('#managerMenu').click();
+await page.locator('#resume').click();
+await page.locator('#playerContractShortcut138').click();
+const playerBefore=await page.evaluate(()=>({games:s.games,money:s.money,cost:releaseCost138(s),titles:s.titles,year:s.year,club:s.club}));
+await page.getByRole('button',{name:'Rescindir meu contrato',exact:true}).click();
+assert.equal(await page.evaluate(()=>s.salary),0);
+assert.equal(await page.evaluate(()=>s.money),playerBefore.money-playerBefore.cost);
+assert.ok(await page.evaluate(()=>s.freeAgent138));
+await shot('14-player-free-agent');
+await page.locator('#play').click();
+assert.equal(await page.evaluate(()=>s.games),playerBefore.games);
+assert.equal(await page.evaluate(()=>s.titles),playerBefore.titles);
+assert.equal(await page.evaluate(()=>s.salary),0);
+await page.locator('#offer').click();
+assert.equal(await page.getByRole('button',{name:'Assinar novo contrato',exact:true}).count(),3);
+await shot('15-player-offers');
+await page.getByRole('button',{name:'Assinar novo contrato',exact:true}).first().click();
+assert.equal(await page.evaluate(()=>s.freeAgent138),null);
+assert.ok(await page.evaluate(()=>s.salary>0&&s.contractEnd>s.year));
+assert.equal(await page.evaluate(()=>s.contractHistory138.length),2);
+await page.reload();await page.waitForFunction(()=>window.TEX_ALL_DATA_READY===true);
+await page.locator('#resume').click();
+assert.equal(await page.evaluate(()=>s.contractHistory138.length),2);
+await page.locator('#new').click();await page.locator('#manageStart').click();
+for(const size of [{width:768,height:1024},{width:1024,height:768},{width:390,height:844}]){
+  await page.setViewportSize(size);
+  for(const tab of ['overview','team','market','finance','cups','career','history']){
+    await page.locator('[data-manager="'+tab+'"]').click();
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'overflow '+size.width+' '+tab);
+  }
+  await page.locator('[data-manager="overview"]').click();
+  await shot('16-layout-'+size.width);
+}
+assert.deepEqual(errors,[]);console.log('PASS actual browser: four modes, transfer, 2D match, coach resignation midseason with table preserved, player free agency with zero salary and games, new contract, save reload, 390/768/1024 layout');}finally{await browser.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});
