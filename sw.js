@@ -1,0 +1,6 @@
+/* Offline application shell. Never caches authentication requests or user data. */
+const CACHE='tex-football-shell-038';
+const SHELL=['./','./index.html','./club-data.js','./club-extra.js','./manifest.webmanifest','./tex-icon.svg'];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('tex-football-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url),base=new URL(self.registration.scope);if(e.request.method!=='GET'||u.origin!==base.origin||!SHELL.some(p=>new URL(p,base).pathname===u.pathname)||u.search)return;e.respondWith(fetch(e.request).then(async r=>{if(r.ok&&r.type==='basic'){const c=await caches.open(CACHE);await c.put(e.request,r.clone())}return r}).catch(async()=>{const c=await caches.open(CACHE);return await c.match(e.request)||await c.match(new URL('./index.html',base))}))});
