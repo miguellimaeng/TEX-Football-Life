@@ -11,4 +11,5 @@ html=html.replace(/<script>([\s\S]*?)<\/script>/g,(_,code)=>'<script>'+transform
 html=html.replace('</style>','\n@supports not (display:grid){.grid,.dashboard-grid,.mode-picker,.home-saves132,.manager-layout,.retirement-paths{display:block!important}.grid>*,.dashboard-grid>*,.mode-picker>*,.home-saves132>*{margin-bottom:10px!important;width:100%!important}.home-hero132{display:block!important}.home-visual132{display:none!important}.manager-top{display:block!important}#managerNav{display:flex;overflow-x:auto;white-space:nowrap}}\n</style>');
 fs.writeFileSync(path.join(dest,'index.html'),html);
 for(const file of ['tex-icon.svg','manifest.webmanifest'])fs.copyFileSync(file,path.join(dest,file));
-fs.copyFileSync('scripts/legacy-dom.js',path.join(dest,'dom-compat.js'));\nconsole.log('Legacy build created',Object.keys(data.clubs).length,'club records',fs.statSync(path.join(dest,'index.html')).size,'bytes');
+fs.copyFileSync('scripts/legacy-dom.js',path.join(dest,'dom-compat.js'));
+console.log('Legacy build created',Object.keys(data.clubs).length,'club records',fs.statSync(path.join(dest,'index.html')).size,'bytes');
