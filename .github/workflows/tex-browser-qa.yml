@@ -2,6 +2,8 @@ name: TEX browser QA
 on:
   pull_request:
     branches: [main]
+  push:
+    branches: ['feature/classic-match']
 permissions:
   contents: read
 jobs:
@@ -16,7 +18,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - run: npm install --no-save --no-package-lock playwright@1.51.1
       - name: Install browser with bounded retry
         run: |
