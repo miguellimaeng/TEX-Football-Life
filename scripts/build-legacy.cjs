@@ -1,6 +1,6 @@
 const fs=require('node:fs'),path=require('node:path'),zlib=require('node:zlib'),babel=require('@babel/core');
 const dest='legacy';fs.mkdirSync(dest,{recursive:true});
-const transform=code=>babel.transformSync(code,{sourceType:'script',presets:[[require('@babel/preset-env'),{targets:{ios:'9.3'},modules:false,useBuiltIns:false}]],comments:false,compact:true}).code;
+const transform=code=>babel.transformSync(code,{sourceType:'script',presets:[[require('@babel/preset-env'),{targets:{ios:'9.3',ie:'11'},forceAllTransforms:true,modules:false,useBuiltIns:false}]],comments:false,compact:true}).code;
 function decode(file){const text=fs.readFileSync(file,'utf8'),m=text.match(/atob\('([^']+)'\)/);if(!m)throw Error('Missing data '+file);return JSON.parse(zlib.gunzipSync(Buffer.from(m[1],'base64')).toString('utf8'))}
 const data=decode('club-data.js'),extra=decode('club-extra.js');for(const name of Object.keys(extra))data.clubs[name]=Object.assign({},data.clubs[name]||{},extra[name]);
 fs.writeFileSync(path.join(dest,'data.js'),'window.TEX_DATA='+JSON.stringify(data)+';window.TEX_DATA_READY=Promise.resolve(window.TEX_DATA);');
