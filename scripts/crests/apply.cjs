@@ -7,8 +7,9 @@ const extra=JSON.parse(zlib.gunzipSync(Buffer.from(m[1],'base64')).toString());
 fs.mkdirSync(path.join(root,'crests'),{recursive:true});const credits={};const failed={};
 const kind=b=>b.slice(0,8).equals(Buffer.from([0x89,0x50,0x4e,0x47,0x0d,0x0a,0x1a,0x0a]))?'png':(b[0]===0xff&&b[1]===0xd8)?'jpg':null;
 (async()=>{for(const [club,a] of Object.entries(acc)){if(extra[club]?.logo&&!extra[club].logo.startsWith('crests/')&&process.env.KEEP!=='0'){continue}
+ if(extra[club]?.logo?.startsWith('crests/')&&fs.existsSync(path.join(root,extra[club].logo)))continue;
  let buf=null;for(let t=0;t<5&&!buf;t++){try{const r=await fetch(a.thumb.replace('//thumb.wikimedia.org','//upload.wikimedia.org').replace(/\?.*$/,'').replace(/\/\d+px-/,'/120px-'),{headers:{'User-Agent':UA}});if(r.ok){buf=Buffer.from(await r.arrayBuffer())}else await sleep(3000*(t+1))}catch(e){await sleep(3000*(t+1))}}
-  const k=buf&&kind(buf);if(!k||buf.length<300||buf.length>60000){failed[club]=buf?('arquivo inválido/tamanho '+buf.length):'download falhou';continue}
+  const k=buf&&kind(buf);if(!k||buf.length<300||buf.length>120000){failed[club]=buf?('arquivo inválido/tamanho '+buf.length):'download falhou';continue}
   const rel='crests/'+slug(club)+'.'+k;fs.writeFileSync(path.join(root,rel),buf);
   const lic=/cc0|cc-zero/i.test(a.license)?'CC0':'Public domain';
   extra[club]={...(extra[club]||{}),logo:rel,logoLicense:lic,logoSource:a.page,logoWikidata:a.id};
