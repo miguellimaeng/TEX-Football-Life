@@ -12,10 +12,11 @@ await page.locator('[data-market133="loans"]').click();await shot('18-outgoing-l
 // Classic view verifies provisional results do not mutate official standings.
 const official143=await page.evaluate(()=>JSON.stringify(management.league));
 await page.getByRole('button',{name:'Modo clássico',exact:true}).click();
-assert.ok(await page.locator('.classic-round143').isVisible());
+assert.ok(await page.locator('.classic-round143:not(.ratings144)').isVisible());
 await page.getByRole('button',{name:'Classificação provisória',exact:true}).click();
 assert.equal(await page.evaluate(()=>JSON.stringify(management.league)),official143);
 await shot('25-classic-standings');
+assert.ok(await page.locator('.ratings144').isVisible());assert.ok(await page.evaluate(()=>Object.values(management.live.ratings144).every(r=>r.minutes===10&&r.note>=1&&r.note<=10)));await shot('27-player-ratings');
 await page.getByRole('button',{name:'Rodada ao vivo',exact:true}).click();
 assert.ok(await page.evaluate(()=>management.live.roundLive143.every(x=>x.steps===1)));
 await shot('26-classic-scores');
