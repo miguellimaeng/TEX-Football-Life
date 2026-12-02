@@ -1,0 +1,1528 @@
+{
+ "Mirassol": {
+  "file": "crests/mirassol.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Mirassol_FC_logo.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q2622870",
+  "bytes": 18799
+ },
+ "Fortaleza": {
+  "file": "crests/fortaleza.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Fortaleza_Esporte_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q188841",
+  "bytes": 6591
+ },
+ "Vila Nova": {
+  "file": "crests/vila-nova.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Vila_Nova_Logo_Oficial.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q1513287",
+  "bytes": 9790
+ },
+ "Sporting CP": {
+  "file": "crests/sporting-cp.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Sporting_Clube_de_Portugal.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q75729",
+  "bytes": 13770
+ },
+ "Liverpool": {
+  "file": "crests/liverpool.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_Liverpool_FC_(2024).png",
+  "wikidata": "https://www.wikidata.org/wiki/Q1130849",
+  "bytes": 4329
+ },
+ "Napoli": {
+  "file": "crests/napoli.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:SSC_Napoli_2024_(deep_blue_navy).svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q2641",
+  "bytes": 4251
+ },
+ "Lazio": {
+  "file": "crests/lazio.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:S.S._Lazio_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q2609",
+  "bytes": 8092
+ },
+ "Atalanta": {
+  "file": "crests/atalanta.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Atalanta_BC.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q1886",
+  "bytes": 17031
+ },
+ "Fiorentina": {
+  "file": "crests/fiorentina.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:ACF_Fiorentina_-_logo_(Italy,_2022).svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q2052",
+  "bytes": 3790
+ },
+ "Bayer Leverkusen": {
+  "file": "crests/bayer-leverkusen.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_TSV_Bayer_04_Leverkusen.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q104761",
+  "bytes": 7535
+ },
+ "Stuttgart": {
+  "file": "crests/stuttgart.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:VfB_Stuttgart_1893_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q4512",
+  "bytes": 13242
+ },
+ "Werder Bremen": {
+  "file": "crests/werder-bremen.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:SV-Werder-Bremen-Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q51976",
+  "bytes": 3589
+ },
+ "Boca Juniors": {
+  "file": "crests/boca-juniors.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Boca_Juniors_logo18.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q170703",
+  "bytes": 14481
+ },
+ "River Plate": {
+  "file": "crests/river-plate.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Club_Atl%C3%A9tico_River_Plate_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q15799",
+  "bytes": 10748
+ },
+ "Racing Club": {
+  "file": "crests/racing-club.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_de_Racing_Club_(2014).svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q276533",
+  "bytes": 4250
+ },
+ "Independiente": {
+  "file": "crests/independiente.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Independiente_de_Avellaneda.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q214978",
+  "bytes": 9468
+ },
+ "San Lorenzo": {
+  "file": "crests/san-lorenzo.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Sanlorenzo_almagro_logo2026.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q218282",
+  "bytes": 24115
+ },
+ "Estudiantes": {
+  "file": "crests/estudiantes.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Estudiantes_de_la_Plata_crest_(2025).svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q214940",
+  "bytes": 3214
+ },
+ "Rosario Central": {
+  "file": "crests/rosario-central.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:RosarioCentral.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q318307",
+  "bytes": 10229
+ },
+ "Vélez Sarsfield": {
+  "file": "crests/velez-sarsfield.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q215163",
+  "bytes": 10797
+ },
+ "AZ Alkmaar": {
+  "file": "crests/az-alkmaar.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:AZ_Alkmaar.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q191264",
+  "bytes": 5953
+ },
+ "Utrecht": {
+  "file": "crests/utrecht.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_Utrecht.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q24680",
+  "bytes": 11520
+ },
+ "Groningen": {
+  "file": "crests/groningen.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_Groningen_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q24711",
+  "bytes": 9410
+ },
+ "De Graafschap": {
+  "file": "crests/de-graafschap.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_Betaald_Voetbal_De_Graafschap.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q221927",
+  "bytes": 14021
+ },
+ "VVV-Venlo": {
+  "file": "crests/vvv-venlo.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:VVV_Venlo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q24689",
+  "bytes": 8994
+ },
+ "Genk": {
+  "file": "crests/genk.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:KRC_Genk_Logo_2016.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q216032",
+  "bytes": 9599
+ },
+ "RWDM": {
+  "file": "crests/rwdm.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Rwdmolenbeek.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q2312558",
+  "bytes": 6323
+ },
+ "Servette": {
+  "file": "crests/servette.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Servette_FC.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q219235",
+  "bytes": 16822
+ },
+ "Neuchâtel Xamax": {
+  "file": "crests/neuchatel-xamax.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Neuchatel_Xamax_logo_2022.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q335195",
+  "bytes": 4356
+ },
+ "Schaffhausen": {
+  "file": "crests/schaffhausen.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Fc_Schaffhausen.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q172247",
+  "bytes": 9828
+ },
+ "Rapid Wien": {
+  "file": "crests/rapid-wien.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:SK_Rapid_Wien_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q131215",
+  "bytes": 13392
+ },
+ "FAC Wien": {
+  "file": "crests/fac-wien.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Floridsdorfer_AC_(logo).svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q696474",
+  "bytes": 16766
+ },
+ "AC Horsens": {
+  "file": "crests/ac-horsens.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:AC_Horsens_logo_2017.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q289286",
+  "bytes": 7771
+ },
+ "B.93": {
+  "file": "crests/b-93.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Ny_Stor_Version_B_93_Logo_20080701_Transparent_Baggrund.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q795173",
+  "bytes": 14576
+ },
+ "Djurgården": {
+  "file": "crests/djurgarden.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Djurgardens_IF_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q622430",
+  "bytes": 9852
+ },
+ "Rosenborg": {
+  "file": "crests/rosenborg.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Rosenborg_Trondheim_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q186785",
+  "bytes": 4848
+ },
+ "Viking": {
+  "file": "crests/viking.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Viking_Logo.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q211177",
+  "bytes": 8776
+ },
+ "Vålerenga": {
+  "file": "crests/valerenga.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:V%C3%A5lerenga_Oslo_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q212819",
+  "bytes": 12213
+ },
+ "Start": {
+  "file": "crests/start.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Start_Kristiansand_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q737947",
+  "bytes": 4609
+ },
+ "Jagiellonia": {
+  "file": "crests/jagiellonia.png",
+  "license": "CC0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Jagiellonia_Bia%C5%82ystok_Logo_1.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q189170",
+  "bytes": 20166
+ },
+ "ŁKS Łódź": {
+  "file": "crests/ks-odz.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:LKS_Lodz.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q345142",
+  "bytes": 11188
+ },
+ "GKS Tychy": {
+  "file": "crests/gks-tychy.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gkstychy.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q1198939",
+  "bytes": 17243
+ },
+ "Baník Ostrava": {
+  "file": "crests/banik-ostrava.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_Ban%C3%ADk_Ostrava_(logo).svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q329471",
+  "bytes": 11712
+ },
+ "Chrudim": {
+  "file": "crests/chrudim.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:MFK_Chrudim_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q6715597",
+  "bytes": 16788
+ },
+ "Panathinaikos": {
+  "file": "crests/panathinaikos.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Panathinaikos.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q4122219",
+  "bytes": 15570
+ },
+ "Dinamo Zagreb": {
+  "file": "crests/dinamo-zagreb.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_GNK_Dinamo_Zagreb_(2019).svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q172803",
+  "bytes": 9653
+ },
+ "Hajduk Split": {
+  "file": "crests/hajduk-split.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:HNK_Hajduk_Split_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q181216",
+  "bytes": 11823
+ },
+ "LAFC": {
+  "file": "crests/lafc.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Football_Club.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q18380286",
+  "bytes": 9892
+ },
+ "Tigres UANL": {
+  "file": "crests/tigres-uanl.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_del_Club_de_F%C3%BAtbol_Tigres_UANL.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q849823",
+  "bytes": 3122
+ },
+ "Huachipato": {
+  "file": "crests/huachipato.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:LogoHFC.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q1023191",
+  "bytes": 10141
+ },
+ "Santiago Wanderers": {
+  "file": "crests/santiago-wanderers.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Santiago_Wanderers.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q719338",
+  "bytes": 17162
+ },
+ "Danubio": {
+  "file": "crests/danubio.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Danubio_Futbol_Club.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q584316",
+  "bytes": 11435
+ },
+ "Liverpool (URU)": {
+  "file": "crests/liverpool-uru.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo-Liverpool.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q1131189",
+  "bytes": 5026
+ },
+ "Montevideo Wanderers": {
+  "file": "crests/montevideo-wanderers.jpg",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Montevideo_Wanderers.jpg",
+  "wikidata": "https://www.wikidata.org/wiki/Q872702",
+  "bytes": 5383
+ },
+ "Rentistas": {
+  "file": "crests/rentistas.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:CA_Rentistas_2020.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q1022933",
+  "bytes": 58243
+ },
+ "Sud América": {
+  "file": "crests/sud-america.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Instituci%C3%B3n_Atl%C3%A9tica_Sud_Am%C3%A9rica.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q392091",
+  "bytes": 6506
+ },
+ "Atenas de San Carlos": {
+  "file": "crests/atenas-de-san-carlos.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Club_Atl%C3%A9tico_Atenas.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q386543",
+  "bytes": 16320
+ },
+ "Millonarios": {
+  "file": "crests/millonarios.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Millonarios_F%C3%BAtbol_Club_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q391984",
+  "bytes": 12491
+ },
+ "Junior Barranquilla": {
+  "file": "crests/junior-barranquilla.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Junior_Barranquilla_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q332524",
+  "bytes": 8007
+ },
+ "Santa Fe": {
+  "file": "crests/santa-fe.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Independiente_Santa_Fe_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q1424072",
+  "bytes": 7061
+ },
+ "Universitario": {
+  "file": "crests/universitario.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_oficial_de_Universitario.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q19066",
+  "bytes": 7262
+ },
+ "Melgar": {
+  "file": "crests/melgar.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FBC_Melgar_de_Arequipa.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q602542",
+  "bytes": 12732
+ },
+ "UTC Cajamarca": {
+  "file": "crests/utc-cajamarca.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:UTC_Cajamarca.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q971843",
+  "bytes": 8011
+ },
+ "Leones del Norte": {
+  "file": "crests/leones-del-norte.png",
+  "license": "CC0",
+  "commons": "https://commons.wikimedia.org/wiki/File:LEONES_FC.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q109313809",
+  "bytes": 20051
+ },
+ "FAR Rabat": {
+  "file": "crests/far-rabat.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:AS_FAR_logo.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q1270141",
+  "bytes": 17922
+ },
+ "Kawkab Marrakech": {
+  "file": "crests/kawkab-marrakech.png",
+  "license": "CC0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Kawkab_Marrakech_(_KACM_)_Logo_png.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q1476115",
+  "bytes": 23754
+ },
+ "Widad Témara": {
+  "file": "crests/widad-temara.png",
+  "license": "CC0",
+  "commons": "https://commons.wikimedia.org/wiki/File:WST.new.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q7998498",
+  "bytes": 12183
+ },
+ "Saint-Étienne": {
+  "file": "crests/saint-etienne.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_AS_Saint-%C3%89tienne.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q19521",
+  "bytes": 11652
+ },
+ "Amiens": {
+  "file": "crests/amiens.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_AC_Amiens_-_2019.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q1933334",
+  "bytes": 14440
+ },
+ "Spezia": {
+  "file": "crests/spezia.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_of_Spezia_Calcio_(2025-).svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q8615",
+  "bytes": 6046
+ },
+ "Monza": {
+  "file": "crests/monza.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_of_AC_Monza.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q289482",
+  "bytes": 18561
+ },
+ "Cesena": {
+  "file": "crests/cesena.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_Cesena_FC_2018.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q16848949",
+  "bytes": 16752
+ },
+ "Schalke 04": {
+  "file": "crests/schalke-04.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_Schalke_04_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q32494",
+  "bytes": 8439
+ },
+ "Nürnberg": {
+  "file": "crests/nurnberg.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:1._FC_N%C3%BCrnberg_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q15786",
+  "bytes": 8632
+ },
+ "Kaiserslautern": {
+  "file": "crests/kaiserslautern.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_1_FC_Kaiserslautern.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q8466",
+  "bytes": 6180
+ },
+ "Caxias": {
+  "file": "crests/caxias.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Oficial_da_Sociedade_Esportiva_e_Recreativa_Caxias_do_Sul.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q1703589",
+  "bytes": 10061
+ },
+ "Confiança": {
+  "file": "crests/confianca.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Associa%C3%A7%C3%A3o_Desportiva_Confian%C3%A7a_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q739701",
+  "bytes": 14463
+ },
+ "Guarani": {
+  "file": "crests/guarani.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Guarani_Futebol_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q1133475",
+  "bytes": 18628
+ },
+ "Santa Cruz": {
+  "file": "crests/santa-cruz.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_Futebol_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q508440",
+  "bytes": 8547
+ },
+ "Aparecidense": {
+  "file": "crests/aparecidense.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Aparecidense2022.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q2337706",
+  "bytes": 22855
+ },
+ "Operário-MT": {
+  "file": "crests/operario-mt.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Oper%C3%A1rio_FC_MT.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q3354098",
+  "bytes": 9444
+ },
+ "Sampaio Corrêa-MA": {
+  "file": "crests/sampaio-correa-ma.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Sampaio_Correa_Futebol_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q2453706",
+  "bytes": 11392
+ },
+ "Piauí": {
+  "file": "crests/piaui.jpg",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:PiauiEsporteClube.jpg",
+  "wikidata": "https://www.wikidata.org/wiki/Q7190396",
+  "bytes": 3810
+ },
+ "CSA": {
+  "file": "crests/csa.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Centro_Sportivo_Alagoano_logo.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q928885",
+  "bytes": 23421
+ },
+ "CSE": {
+  "file": "crests/cse.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:CSE_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q949546",
+  "bytes": 8824
+ },
+ "Atlético de Alagoinhas": {
+  "file": "crests/atletico-de-alagoinhas.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:AA_Alagoinhas_-_BA.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q2067179",
+  "bytes": 10434
+ },
+ "ABECAT": {
+  "file": "crests/abecat.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:ABECAT_Ouvidorense_(Logo_2025).svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q48867267",
+  "bytes": 14784
+ },
+ "Tombense": {
+  "file": "crests/tombense.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Tombense_FC.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q1138634",
+  "bytes": 2678
+ },
+ "America-RJ": {
+  "file": "crests/america-rj.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:America_Football_Club_(Rio_de_Janeiro,_Brazil)_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q463147",
+  "bytes": 8685
+ },
+ "Portuguesa-SP": {
+  "file": "crests/portuguesa-sp.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Portuguesa_de_Desportos.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q204675",
+  "bytes": 14124
+ },
+ "XV de Piracicaba": {
+  "file": "crests/xv-de-piracicaba.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_XV_de_Novembro_de_Piracicaba_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q2631312",
+  "bytes": 5720
+ },
+ "Blumenau": {
+  "file": "crests/blumenau.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Blumenau_EC.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q2907374",
+  "bytes": 11109
+ },
+ "São José-RS": {
+  "file": "crests/sao-jose-rs.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_S%C3%A3o_Jos%C3%A9_logo.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q2508225",
+  "bytes": 21121
+ },
+ "Nice": {
+  "file": "crests/nice.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:OGC_Nice_(simplified_logo).svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q185163",
+  "bytes": 10304
+ },
+ "Roda JC": {
+  "file": "crests/roda-jc.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Roda_JC_Kerkrade.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q24719",
+  "bytes": 7656
+ },
+ "Sturm Graz": {
+  "file": "crests/sturm-graz.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:SK_Sturm_Graz.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q124007617",
+  "bytes": 6263
+ },
+ "Austria Wien": {
+  "file": "crests/austria-wien.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FK_Austria_Wien_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q131209",
+  "bytes": 17349
+ },
+ "SV Ried": {
+  "file": "crests/sv-ried.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:SV_Ried.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q457460",
+  "bytes": 11444
+ },
+ "Jablonec": {
+  "file": "crests/jablonec.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FK_Jablonec_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q425599",
+  "bytes": 15675
+ },
+ "Monterrey": {
+  "file": "crests/monterrey.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Club_de_F%C3%BAtbol_Monterrey_2019_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q768253",
+  "bytes": 11515
+ },
+ "Atlante": {
+  "file": "crests/atlante.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Atlante_FC_logo.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q849949",
+  "bytes": 67124
+ },
+ "Cúcuta Deportivo": {
+  "file": "crests/cucuta-deportivo.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_del_C%C3%BAcuta_Deportivo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q616380",
+  "bytes": 7066
+ },
+ "Wydad Casablanca": {
+  "file": "crests/wydad-casablanca.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Wydad_Athletic_Club_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/Q1139095",
+  "bytes": 14703
+ },
+ "Nueva Chicago": {
+  "file": "crests/nueva-chicago.png",
+  "license": "CC0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Nueva_Chicago_Logo.png",
+  "wikidata": "https://www.wikidata.org/wiki/Q744555",
+  "bytes": 71950
+ },
+ "Trem": {
+  "file": "crests/trem.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Trem_Desportivo_Clube_(2022).png",
+  "wikidata": "https://www.wikidata.org/wiki/Q2588630",
+  "bytes": 75770
+ },
+ "Académico de Viseu": {
+  "file": "crests/academico-de-viseu.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:A.C._Viseu.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 4818
+ },
+ "Troyes": {
+  "file": "crests/troyes.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:ESTAC_Troyes_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 26135
+ },
+ "Juventus": {
+  "file": "crests/juventus.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_%28Italy%2C_2020%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 1846
+ },
+ "Internazionale": {
+  "file": "crests/internazionale.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_Internazionale_Milano_2021.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7176
+ },
+ "Milan": {
+  "file": "crests/milan.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 16799
+ },
+ "Bayern München": {
+  "file": "crests/bayern-munchen.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_Bayern_M%C3%BCnchen_logo_%282024%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 15725
+ },
+ "Borussia Dortmund": {
+  "file": "crests/borussia-dortmund.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7861
+ },
+ "Hertha BSC": {
+  "file": "crests/hertha-bsc.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Hertha_BSC_Logo_2012.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10017
+ },
+ "Hannover 96": {
+  "file": "crests/hannover-96.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Hannover_96_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 9005
+ },
+ "Fortuna Düsseldorf": {
+  "file": "crests/fortuna-dusseldorf.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Fortuna_D%C3%BCsseldorf.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 11371
+ },
+ "Karlsruher SC": {
+  "file": "crests/karlsruher-sc.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Karlsruher_SC_Logo_2.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 8487
+ },
+ "Ferro Carril Oeste": {
+  "file": "crests/ferro-carril-oeste.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_club_ferro_c_oeste.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 9600
+ },
+ "Almirante Brown": {
+  "file": "crests/almirante-brown.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Original_del_Club_Almirante_Brown.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 13164
+ },
+ "Basel": {
+  "file": "crests/basel.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_Basel_crest.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 16136
+ },
+ "Zürich": {
+  "file": "crests/zurich.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_Zurich_Logo_2022.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7597
+ },
+ "Lugano": {
+  "file": "crests/lugano.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_FC_Lugano_2025.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 3443
+ },
+ "St. Gallen": {
+  "file": "crests/st-gallen.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_St._Gallen_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 13147
+ },
+ "Lausanne-Sport": {
+  "file": "crests/lausanne-sport.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_Lausanne-Sport_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 1608
+ },
+ "Étoile Carouge": {
+  "file": "crests/etoile-carouge.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:%C3%89toile_Carouge_FC_2023_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 14994
+ },
+ "LASK": {
+  "file": "crests/lask.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:LASK-Logo_2023.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 4955
+ },
+ "Admira Wacker": {
+  "file": "crests/admira-wacker.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Admira_Wacker_logo_2024.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7308
+ },
+ "Austria Lustenau": {
+  "file": "crests/austria-lustenau.png",
+  "license": "CC0",
+  "commons": "https://commons.wikimedia.org/wiki/File:SC_Austria_Lustenau.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10415
+ },
+ "Malmö FF": {
+  "file": "crests/malmo-ff.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Malmo_FF_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7907
+ },
+ "IFK Norrköping": {
+  "file": "crests/ifk-norrkoping.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:IFK_Norrkoping_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 15266
+ },
+ "Landskrona BoIS": {
+  "file": "crests/landskrona-bois.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Landskrona_BoIS.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 6454
+ },
+ "Molde": {
+  "file": "crests/molde.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Molde_Fotball_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7520
+ },
+ "Brann": {
+  "file": "crests/brann.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Brann_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 4406
+ },
+ "Lillestrøm": {
+  "file": "crests/lillestr-m.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Lillestrom_SK_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 5362
+ },
+ "Raków Częstochowa": {
+  "file": "crests/rakow-czestochowa.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Rks_rakow_crest_ai.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 15463
+ },
+ "Ruch Chorzów": {
+  "file": "crests/ruch-chorzow.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Ruch_Chorz%C3%B3w_-_Herb_%282021%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 14827
+ },
+ "Sparta Praha": {
+  "file": "crests/sparta-praha.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:AC-Sparta-LOGO2021.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 9538
+ },
+ "Slavia Praha": {
+  "file": "crests/slavia-praha.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:SK_Slavia_Praha_full_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 6084
+ },
+ "Sigma Olomouc": {
+  "file": "crests/sigma-olomouc.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:SK_Sigma_Olomouc_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 12554
+ },
+ "Dukla Praha": {
+  "file": "crests/dukla-praha.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FK_Dukla_Praha_logo.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 15112
+ },
+ "Galatasaray": {
+  "file": "crests/galatasaray.png",
+  "license": "CC0",
+  "commons": "https://commons.wikimedia.org/wiki/File:Galatasaray_S.K._Logo_2026_5-stars.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7242
+ },
+ "Beşiktaş": {
+  "file": "crests/besiktas.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:BesiktasJK-Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 13020
+ },
+ "LA Galaxy": {
+  "file": "crests/la-galaxy.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Los_Angeles_Galaxy_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 13575
+ },
+ "New York City FC": {
+  "file": "crests/new-york-city-fc.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_New_York_City_FC_2025.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 19844
+ },
+ "Columbus Crew": {
+  "file": "crests/columbus-crew.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Columbus_Crew_logo_2021.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 8413
+ },
+ "Portland Timbers": {
+  "file": "crests/portland-timbers.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Portland_Timbers_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10560
+ },
+ "Louisville City": {
+  "file": "crests/louisville-city.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Louisville_City_FC_2020_logo_primary.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 14419
+ },
+ "Tampa Bay Rowdies": {
+  "file": "crests/tampa-bay-rowdies.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Tampa_Bay_Rowdies_logo_%28with_Tampa_Bay%2C_two_gold_stars%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7356
+ },
+ "Cruz Azul": {
+  "file": "crests/cruz-azul.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Club_de_F%C3%BAtbol_Cruz_Azul_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10838
+ },
+ "Toluca": {
+  "file": "crests/toluca.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Club_Toluca_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 12709
+ },
+ "Universidad de Chile": {
+  "file": "crests/universidad-de-chile.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Emblema_del_Club_Universidad_de_Chile.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 16501
+ },
+ "Peñarol": {
+  "file": "crests/penarol.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Pe%C3%B1arol.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 4313
+ },
+ "Nacional (URU)": {
+  "file": "crests/nacional-uru.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Club_Nacional_de_Football_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 8421
+ },
+ "Central Español": {
+  "file": "crests/central-espanol.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Central_Espa%C3%B1ol_2020.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10966
+ },
+ "Atlético Nacional": {
+  "file": "crests/atletico-nacional.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Atletico_Nacional_Logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10101
+ },
+ "Deportivo Cali": {
+  "file": "crests/deportivo-cali.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Deportivo_Cali.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10553
+ },
+ "Independiente Medellín": {
+  "file": "crests/independiente-medellin.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Deportivo_Independiente_Medell%C3%ADn_logo_%282026%2C_official%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 14914
+ },
+ "Deportes Tolima": {
+  "file": "crests/deportes-tolima.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Tolima_Campe%C3%B3n_2018.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 13085
+ },
+ "Atlético Huila": {
+  "file": "crests/atletico-huila.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_de_Atl%C3%A9tico_Huila.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10035
+ },
+ "Alianza Lima": {
+  "file": "crests/alianza-lima.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Alianza_Lima.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 8811
+ },
+ "Deportivo Municipal": {
+  "file": "crests/deportivo-municipal.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Deportivo_Municipal.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 9077
+ },
+ "Unión Comercio": {
+  "file": "crests/union-comercio.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Union_Comercio.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 6629
+ },
+ "Juan Aurich": {
+  "file": "crests/juan-aurich.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Juan_Aurich_de_Chiclayo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7799
+ },
+ "LDU Quito": {
+  "file": "crests/ldu-quito.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Liga_Deportiva_Universitaria_%28Ecuador%29_logo_%285_stars%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 12784
+ },
+ "Barcelona SC": {
+  "file": "crests/barcelona-sc.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Barcelona_Sporting_Club_%28Guayaquil%2C_Ecuador%29_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 13853
+ },
+ "Independiente del Valle": {
+  "file": "crests/independiente-del-valle.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudoindependientedelvalle2023.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 19594
+ },
+ "Vissel Kobe": {
+  "file": "crests/vissel-kobe.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Vissel_Kobe_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 9200
+ },
+ "Gamba Osaka": {
+  "file": "crests/gamba-osaka.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gamba_Osaka_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 4250
+ },
+ "Flamengo": {
+  "file": "crests/flamengo.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Clube_de_Regatas_do_Flamengo_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 5345
+ },
+ "Palmeiras": {
+  "file": "crests/palmeiras.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Sociedade_Esportiva_Palmeiras_logo_%281_red_star%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 20707
+ },
+ "Cruzeiro": {
+  "file": "crests/cruzeiro.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Cruzeiro_Esporte_Clube_%28logo%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 17251
+ },
+ "Fluminense": {
+  "file": "crests/fluminense.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Fluminense_Football_Club.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 12482
+ },
+ "Botafogo": {
+  "file": "crests/botafogo.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Botafogo_de_Futebol_e_Regatas_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 4016
+ },
+ "Bahia": {
+  "file": "crests/bahia.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Bahia_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 20139
+ },
+ "São Paulo": {
+  "file": "crests/sao-paulo.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Futebol_Clube_logo_%282022%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 4677
+ },
+ "Grêmio": {
+  "file": "crests/gremio.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gremio_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 13312
+ },
+ "Atlético-MG": {
+  "file": "crests/atletico-mg.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Clube_Atl%C3%A9tico_Mineiro_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 12585
+ },
+ "Santos": {
+  "file": "crests/santos.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Santos_Futebol_Clube_logo_%28with_two_stars_and_a_golden_crown%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 9945
+ },
+ "Vitória": {
+  "file": "crests/vitoria.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Vit%C3%B3ria_%282024%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 11872
+ },
+ "Internacional": {
+  "file": "crests/internacional.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Sport_Club_Internacional_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 15045
+ },
+ "Coritiba": {
+  "file": "crests/coritiba.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Coritiba_Foot_Ball_Club_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 20482
+ },
+ "Athletico-PR": {
+  "file": "crests/athletico-pr.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Athletico_Paranaense_%28Logo_2019%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7710
+ },
+ "Chapecoense": {
+  "file": "crests/chapecoense.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 19040
+ },
+ "Remo": {
+  "file": "crests/remo.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Clube_do_Remo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 11890
+ },
+ "Athletic Club": {
+  "file": "crests/athletic-club.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Athletic_Club_%28Minas_Gerais%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 9467
+ },
+ "Atlético-GO": {
+  "file": "crests/atletico-go.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Atl%C3%A9tico_Clube_Goianiense_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10138
+ },
+ "Avaí": {
+  "file": "crests/avai.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Ava%C3%AD_Futebol_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 4992
+ },
+ "Botafogo-SP": {
+  "file": "crests/botafogo-sp.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Botafogo_Futebol_Clube.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 6530
+ },
+ "Ceará": {
+  "file": "crests/ceara.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Cear%C3%A1_Sporting_Club_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 5592
+ },
+ "Criciúma": {
+  "file": "crests/criciuma.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Crici%C3%BAma_EC_2025_crest.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 4865
+ },
+ "Cuiabá": {
+  "file": "crests/cuiaba.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Cuiab%C3%A1_Esporte_Clube.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 8928
+ },
+ "Goiás": {
+  "file": "crests/goias.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Goi%C3%A1s_Esporte_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 14384
+ },
+ "Juventude": {
+  "file": "crests/juventude.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Juventude_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 17376
+ },
+ "Náutico": {
+  "file": "crests/nautico.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:NauticoRR.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 15289
+ },
+ "Ponte Preta": {
+  "file": "crests/ponte-preta.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Logo_AA_Ponte_Preta.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 12214
+ },
+ "Anápolis": {
+  "file": "crests/anapolis.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:An%C3%A1polis_Futebol_Clube_logo_%28official%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10494
+ },
+ "Botafogo-PB": {
+  "file": "crests/botafogo-pb.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Botafogo_Futebol_Clube_%28Jo%C3%A3o_Pessoa%2C_Para%C3%ADba%29_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7961
+ },
+ "Brusque": {
+  "file": "crests/brusque.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Brusque_Futebol_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10074
+ },
+ "Ituano": {
+  "file": "crests/ituano.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Oficial_do_Ituano_Futebol_Clube.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 9781
+ },
+ "Maringá": {
+  "file": "crests/maringa.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_do_Maring%C3%A1_FC_2026.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 14181
+ },
+ "Volta Redonda": {
+  "file": "crests/volta-redonda.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Volta_Redonda_Futebol_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7568
+ },
+ "Monte Roraima": {
+  "file": "crests/monte-roraima.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Monte_Roraima_Futebol.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 13002
+ },
+ "Luverdense": {
+  "file": "crests/luverdense.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Luverdense_%283_stars%29.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 13157
+ },
+ "Mixto": {
+  "file": "crests/mixto.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Mixto_EC.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 2660
+ },
+ "Tocantinópolis": {
+  "file": "crests/tocantinopolis.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Tocantinopolis_EC.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 14970
+ },
+ "América-RN": {
+  "file": "crests/america-rn.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Am%C3%A9rica_Futebol_Clube_%28Natal%2C_Rio_Grande_do_Norte%29_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 16743
+ },
+ "Treze": {
+  "file": "crests/treze.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Treze_Futebol_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 14550
+ },
+ "Uberlândia": {
+  "file": "crests/uberlandia.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Uberl%C3%A2ndia_Esporte_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 13526
+ },
+ "Operário-MS": {
+  "file": "crests/operario-ms.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Operario_FC_MS.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10589
+ },
+ "Noroeste": {
+  "file": "crests/noroeste.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Noroeste.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 8606
+ },
+ "Azuriz": {
+  "file": "crests/azuriz.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Azuriz_FC.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 8089
+ },
+ "Marseille": {
+  "file": "crests/marseille.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_2026_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 11575
+ },
+ "Universidad Católica (CHI)": {
+  "file": "crests/universidad-catolica-chi.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Club_Deportivo_Universidad_Cat%C3%B3lica.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 3308
+ },
+ "Boston River": {
+  "file": "crests/boston-river.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_Boston_River_2019.png",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7372
+ },
+ "Sporting Cristal": {
+  "file": "crests/sporting-cristal.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Escudo_de_Sporting_Cristal_2025.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7403
+ },
+ "FC Tokyo": {
+  "file": "crests/fc-tokyo.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:FC_Tokyo_%28logo%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 7925
+ },
+ "América-MG": {
+  "file": "crests/america-mg.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Am%C3%A9rica_Futebol_Clube_%28Belo_Horizonte%2C_Minas_Gerais%29_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 9707
+ },
+ "Operário-PR": {
+  "file": "crests/operario-pr.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Oper%C3%A1rio_Ferrovi%C3%A1rio_Esporte_Clube_logo.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 19200
+ },
+ "Madureira": {
+  "file": "crests/madureira.png",
+  "license": "Public domain",
+  "commons": "https://commons.wikimedia.org/wiki/File:Madureira_EC_%28RJ%29.svg",
+  "wikidata": "https://www.wikidata.org/wiki/",
+  "bytes": 10921
+ }
+}

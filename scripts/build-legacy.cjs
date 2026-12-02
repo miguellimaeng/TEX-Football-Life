@@ -10,6 +10,7 @@ let html=fs.readFileSync('index.html','utf8');html=html.replace(/<script src="cl
 html=html.replace(/<script>([\s\S]*?)<\/script>/g,(_,code)=>'<script>'+transform(code+'\n;window.TEX_QA_DRAW=function(){return drawManage.apply(this,arguments)};window.TEX_QA_AGENCY=function(a){return drawAgency128(a)};window.TEX_QA_EVENT=function(){return drawEvent()};').replace(/<\/script/gi,'<\\/script')+'</script>');
 html=html.replace('</style>','\n@supports not (display:grid){.grid,.dashboard-grid,.mode-picker,.home-saves132,.manager-layout,.retirement-paths{display:block!important}.grid>*,.dashboard-grid>*,.mode-picker>*,.home-saves132>*{margin-bottom:10px!important;width:100%!important}.home-hero132{display:block!important}.home-visual132{display:none!important}.manager-top{display:block!important}#managerNav{display:flex;overflow-x:auto;white-space:nowrap}}\n</style>');
 fs.writeFileSync(path.join(dest,'index.html'),html);
+if(fs.existsSync('crests'))fs.cpSync('crests',path.join(dest,'crests'),{recursive:true});
 for(const file of ['tex-icon.svg','manifest.webmanifest'])fs.copyFileSync(file,path.join(dest,file));
 fs.copyFileSync('scripts/legacy-dom.js',path.join(dest,'dom-compat.js'));
 console.log('Legacy build created',Object.keys(data.clubs).length,'club records',fs.statSync(path.join(dest,'index.html')).size,'bytes');
