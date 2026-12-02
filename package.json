@@ -1,0 +1,16 @@
+{
+  "name": "tex-football-life",
+  "private": true,
+  "scripts": {
+    "build:legacy": "node scripts/build-legacy.cjs",
+    "build": "node scripts/build-legacy.cjs && node scripts/package-site.cjs"
+  },
+  "devDependencies": {
+    "@babel/core": "7.26.10",
+    "@babel/preset-env": "7.26.9",
+    "core-js": "3.41.0",
+    "regenerator-runtime": "0.14.1",
+    "core-js-bundle": "3.41.0",
+    "acorn": "8.14.1"
+  }
+}
