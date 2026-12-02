@@ -37,6 +37,16 @@ assert.ok(await page.locator('.classic-round143:not(.ratings144)').isVisible());
 await page.getByRole('button',{name:'Classificação provisória',exact:true}).click();
 assert.equal(await page.evaluate(()=>JSON.stringify(management.league)),official143);
 await shot('25-classic-standings');
+await page.getByRole('button',{name:'Som: desligado',exact:true}).click();
+await page.waitForFunction(()=>sound146&&!!crowd147);
+await page.locator('[aria-label="Volume da torcida"]').fill('60');
+assert.equal(await page.evaluate(()=>volume147),.6);
+await page.getByRole('button',{name:'Som: ligado',exact:true}).click();
+assert.ok(await page.evaluate(()=>!sound146&&!crowd147));
+await shot('29-audio-controls');
+const crestAudit=await page.evaluate(()=>{const names=[...new Set([...Object.values(managerPool(management)).flat(),...Object.keys(management.clubUniverse)])].sort();const rows=names.map(name=>({name,kind:crestFor(name).dataset.crestKind,license:clubData(name)?.logoLicense||null}));return {total:rows.length,source:rows.filter(x=>x.kind==='source').length,missing:rows.filter(x=>x.kind!=='source').map(x=>x.name)}});
+fs.writeFileSync('qa-screens/crest-audit.json',JSON.stringify(crestAudit,null,2));console.log('CREST_AUDIT '+JSON.stringify(crestAudit));
+
 assert.ok(await page.locator('.ratings144').isVisible());assert.ok(await page.evaluate(()=>Object.values(management.live.ratings144).every(r=>r.minutes===10&&r.note>=1&&r.note<=10)));await shot('27-player-ratings');
 await page.getByRole('button',{name:'Rodada ao vivo',exact:true}).click();
 assert.ok(await page.evaluate(()=>management.live.roundLive143.every(x=>x.steps===1)));
