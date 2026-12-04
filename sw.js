@@ -1,5 +1,5 @@
 /* Offline application shell. Never caches authentication requests or user data. */
-const CACHE='tex-football-shell-041';
+const CACHE='tex-football-shell-042';
 const SHELL=['./','./index.html','./club-data.js','./club-extra.js','./manifest.webmanifest','./tex-icon.svg'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('tex-football-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
