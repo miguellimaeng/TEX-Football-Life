@@ -1,0 +1,247 @@
+# Elencos: Wikipedia em ingles (CC BY-SA 4.0), consultados em 30/12/2026.
+# Formato: *Clube|artigo|estadio|capacidade ; G/D/M/A: numero nome ano-de-nascimento(2 digitos, aproximado, omitido se desconhecido)
+*Arsenal|Arsenal F.C.|Emirates Stadium|60704
+G: 1 David Raya 95, 13 Kepa Arrizabalaga 94, 30 Illan Meslier 00
+D: 2 William Saliba 01, 3 Cristhian Mosquera 04, 4 Ben White 97, 5 Piero Hincapié 02, 6 Gabriel Magalhães 97, 12 Jurriën Timber 01, 15 Ezri Konsa 97, 33 Riccardo Calafiori 02, 49 Myles Lewis-Skelly 06
+M: 8 Martin Ødegaard 98, 10 Eberechi Eze 98, 23 Mikel Merino 96, 36 Martín Zubimendi 99, 39 Bruno Guimarães 97, 41 Declan Rice 99
+A: 7 Bukayo Saka 01, 14 Viktor Gyökeres 98, 17 Christos Tzolis 02, 20 Noni Madueke 02, 29 Kai Havertz 99
+*Aston Villa|Aston Villa F.C.|Villa Park|42918
+G: 1 Zion Suzuki 02, 40 Marco Bizot 91, 42 James Wright
+D: 2 Matty Cash 97, 3 Victor Lindelöf 94, 4 Taylor Harwood-Bellis 02, 5 Tyrone Mings 93, 13 Matteo Ruggeri 02, 14 Pau Torres 97, 22 Ian Maatsen 02, 29 Aaron Wan-Bissaka 97, 48 Modou Kéba Cissé 05
+M: 6 Ross Barkley 93, 7 John McGinn 94, 8 Boubacar Kamara 99, 24 Amadou Onana 01, 26 Lamare Bogarde 04, 27 Leon Goretzka 95, 35 João Gomes 01, 44 Johan Manzambi 05, 53 George Hemmings 07
+A: 10 Emiliano Buendía 96, 11 Nicolas Jackson 01, 17 Alejandro Garnacho 04, 18 Tammy Abraham 97, 19 Ibrahim Mbaye 08, 39 Brian Madjo 09, 47 Alysson 06
+*Chelsea|Chelsea F.C.|Stamford Bridge|40022
+G: 1 Emiliano Martínez 92, 28 Teddy Sharman-Lowe 03, 39 Mike Penders 05, 44 Gabriel Slonina 04
+D: 2 Marco Palestra 05, 3 Wesley Fofana 00, 5 Maxence Lacroix 00, 6 Levi Colwill 03, 21 Jorrel Hato 06, 24 Reece James 99, 27 Malo Gusto 03, 29 Pep Chavarría 98, 30 Aarón Anselmino 05, 34 Josh Acheampong 06, 37 Olutayo Subuloye
+M: 4 Valentín Barco 04, 10 Cole Palmer 02, 14 Jordan Henderson 90, 17 Morgan Rogers 02, 25 Moisés Caicedo 01, 31 Reggie Watson, 32 Mahdi Nicoll-Jazuli, 45 Roméo Lavia 04
+A: 7 Pedro Neto 00, 9 João Pedro 01, 11 Jamie Gittens 04, 18 Danny Welbeck 90, 22 Emmanuel Emegha 03, 23 Geovany Quenda 07, 41 Estêvão 07
+*Liverpool|Liverpool F.C.|Anfield|61276
+G: 1 Alisson Becker 92, 25 Giorgi Mamardashvili 00, 28 Freddie Woodman 97, 56 Vítězslav Jaroš 01, 95 Harvey Davies 03
+D: 2 Joe Gomez 97, 4 Virgil van Dijk 91, 5 Jérémy Jacquet 05, 6 Milos Kerkez 03, 12 Conor Bradley 03, 15 Giovanni Leoni 06, 21 Kostas Tsimikas 96, 30 Jeremie Frimpong 00, 33 Ronald Araújo 99, 44 Luke Chambers 04
+M: 3 Wataru Endo 93, 7 Florian Wirtz 03, 8 Dominik Szoboszlai 00, 10 Alexis Mac Allister 98, 38 Ryan Gravenberch 02, 42 Trey Nyoni 07, 53 James McConnell 04
+A: 9 Alexander Isak 99, 14 Federico Chiesa 97, 18 Cody Gakpo 99, 22 Hugo Ekitike 02, 23 Víctor Muñoz 03, 29 Bradley Barcola 02, 67 Lewis Koumas 05, 73 Rio Ngumoha 08, 76 Jayden Danns 06
+*Manchester City|Manchester City F.C.|Etihad Stadium|
+G: 1 Gianluigi Donnarumma 99, 13 Marcus Bettinelli 92, 28 Gerónimo Rulli 92
+D: 3 Rúben Dias 97, 6 Marc Guéhi 00, 21 Rayan Aït-Nouri 01, 22 Vitor Reis 06, 24 Joško Gvardiol 02, 27 Matheus Nunes 98, 45 Abdukodir Khusanov 04, 61 Kaden Braithwaite 08, 82 Rico Lewis 04
+M: 5 Elliot Anderson 02, 8 Mateo Kovačić 94, 10 Rayan Cherki 03, 17 Enzo Fernández 01, 32 Ayyoub Bouaddi 07, 33 Nico O'Reilly 05, 47 Phil Foden 00, 75 Floyd Samba 08
+A: 7 Iliman Ndiaye 00, 9 Erling Haaland 00, 11 Jérémy Doku 02, 37 Allan 04, 42 Antoine Semenyo 00, 56 Ryan McAidoo 08
+*Manchester United|Manchester United F.C.|Old Trafford|74197
+G: 1 Senne Lammens 02, 12 Karl Darlow 90, 22 Tom Heaton 86, 45 Dermot Mee 02
+D: 2 Diogo Dalot 99, 3 Noussair Mazraoui 97, 4 Matthijs de Ligt 99, 5 Harry Maguire 93, 6 Lisandro Martínez 98, 13 Patrick Dorgu 04, 15 Leny Yoro 05, 23 Luke Shaw 95, 26 Ayden Heaven 06, 41 Harry Amass 07
+M: 7 Mason Mount 99, 8 Bruno Fernandes 94, 17 Andrey Santos 04, 18 Youri Tielemans 97, 20 Carlos Baleba 04, 25 Manuel Ugarte 01, 37 Kobbie Mainoo 05, 38 Jack Fletcher 07, 39 Tyler Fletcher 07
+A: 9 Marcus Rashford 97, 10 Matheus Cunha 99, 11 Joshua Zirkzee 01, 16 Amad Diallo 02, 19 Bryan Mbeumo 99, 30 Benjamin Šeško 03, 31 Shea Lacey 07
+*Newcastle United|Newcastle United F.C.|St James' Park|52305
+G: 1 Nick Pope 92, 21 Lukáš Horníček 02, 24 Ewen Jaouen 05, 29 Mark Gillespie 92, 31 Aidan Harris
+D: 2 Tino Livramento 02, 3 Lewis Hall 04, 4 Sven Botman 00, 5 Fabian Schär 91, 12 Malick Thiaw 01, 33 Dan Burn 92, 37 Amar Dedić 02
+M: 6 Nico González 02, 8 Aladji Bamba 06, 14 Sean Steur 08, 23 Jacob Murphy 95, 28 Joe Willock 99, 41 Jacob Ramsey 01, 67 Lewis Miley 06
+A: 7 Joelinton 96, 9 Yoane Wissa 96, 10 William Osula 03, 11 Harvey Barnes 97, 17 Bazoumana Touré 06, 19 Anthony Elanga 02, 20 Matias Fernandez-Pardo 05
+*Tottenham|Tottenham Hotspur F.C.|Tottenham Hotspur Stadium|62850
+G: 31 Antonín Kinský 03, 39 Martin Dúbravka 89, 40 Brandon Austin 99
+D: 3 Andy Robertson 94, 4 Tosin Adarabioyo 97, 5 Marcos Senesi 97, 6 Jan Paul van Hecke 00, 13 Destiny Udogie 02, 23 Pedro Porro 99, 33 Ben Davies 93, 37 Micky van de Ven 01, 67 Jun'ai Byfield 08
+M: 7 Xavi Simons 03, 8 Conor Gallagher 00, 10 James Maddison 96, 14 Archie Gray 06, 15 Lucas Bergvall 06, 16 Sandro Tonali 00, 18 Mateus Fernandes 04, 30 Rodrigo Bentancur 97, 68 Luca Williams-Barnett 08
+A: 9 Richarlison 97, 11 Mathys Tel 05, 17 Sávio 04, 19 Dominic Solanke 97, 20 Mohammed Kudus 00, 21 Dejan Kulusevski 00, 22 Omar Marmoush 99, 27 Mykhailo Mudryk 01, 28 Wilson Odobert 04
+*Benfica|S.L. Benfica|Estádio da Luz|
+G: 1 Anatoliy Trubin 01, 24 Samuel Soares 02, 50 Diogo Ferreira 07
+D: 2 Clément Lenglet 95, 3 Alessandro Circati 03, 6 Alexander Bah 97, 26 Samuel Dahl 03, 33 Gabriel Índio, 34 Souffian El Karouani 00, 44 Tomás Araújo 02, 58 Daniel Banjaqui 08, 62 José Neto 08
+M: 5 Enzo Barrenechea 01, 8 Fredrik Aursnes 95, 10 Heorhiy Sudakov 02, 13 Jakub Kamiński 02, 16 Manu Silva 01, 18 Leandro Barreiro 00, 27 Rafa Silva 93, 30 Claudio Echeverri 06, 36 João Palhinha 95
+A: 11 Dodi Lukébakio 97, 14 Vangelis Pavlidis 98, 21 Andreas Schjelderup 04, 22 Jhon Durán 03, 25 Gianluca Prestianni 06, 72 Anísio Cabral 08
+*Paris Saint-Germain|Paris Saint-Germain FC|Parc des Princes|48229
+G: 16 Alessandro Longoni 08, 30 Lucas Chevalier 01, 39 Matvey Safonov 99
+D: 2 Achraf Hakimi 98, 4 Lucas Beraldo 03, 5 Marquinhos 94, 6 Illia Zabarnyi 02, 12 Lucas Digne 93, 21 Lucas Hernandez 96, 25 Nuno Mendes 02, 51 Willian Pacho 01
+M: 8 Fabián Ruiz 96, 11 Maghnes Akliouche 02, 17 Vitinha 00, 24 Senny Mayulu 06, 27 Dro Fernández 08, 33 Warren Zaïre-Emery 06, 87 João Neves 04
+A: 7 Khvicha Kvaratskhelia 01, 9 Ferran Torres 00, 10 Ousmane Dembélé 97, 14 Désiré Doué 05, 22 Mika Godts 05, 47 Quentin Ndjantou 07
+*Monaco|AS Monaco FC|Stade Louis II|
+G: 1 Lukas Hradecky 89, 16 Philipp Köhn 98, 40 Jules Stawiecki
+D: 2 Vanderson 01, 4 Jordan Teze 99, 13 Christian Mawissa 05, 20 Flávio Nazinho 03, 22 Mohammed Salisu 99, 44 Samuel Nibombé 07, 49 Ilane Touré, 72 Sadibou Sané 04
+M: 6 Denis Zakaria 96, 8 Lamine Camara 04, 10 Aleksandr Golovin 96, 15 Eric Dier 94, 17 Stanis Idumbo 05, 18 Takumi Minamino 95, 19 Pape Cabral 07, 28 Mamadou Coulibaly 04, 37 Edan Diop 04, 41 Aymen Assab, 46 Anis Soubeir
+A: 7 Mathys Detourbet 07, 9 Folarin Balogun 01, 11 Matthis Abline 03, 14 Mika Biereth 03, 29 Paris Brunner 06, 31 Ansu Fati 02, 42 Oumar Konaté, 47 Safouane Benzahra
+*Lille|Lille OSC|Stade Pierre-Mauroy|50186
+G: 1 Berke Özer 00, 12 Orlando Gill 00
+D: 2 Loun Srdanović 05, 3 Nathan Ngoy 03, 4 Alexsandro 99, 15 Romain Perraud 97, 22 Tiago Santos 02, 23 Tanguy Nianzou 02, 24 Calvin Verdonk 97, 26 Isaac Cossier 06, 38 Maxima Goffi
+M: 6 Nabil Bentaleb 94, 10 Hákon Haraldsson 03, 14 Maurits Kjærgaard 03, 17 Ngal'ayel Mukau 04, 21 Benjamin André 90
+A: 7 Dilane Bakwa 02, 8 Ethan Mbappé 06, 9 Olivier Giroud 86, 11 Osame Sahraoui 01, 18 Ayase Ueda 98, 19 Başar Önal 04, 28 Gaëtan Perrin 96, 29 Hamza Igamane 02, 35 Soriba Diaoune 07
+*Nice|OGC Nice|Allianz Riviera|36178
+G: 23 Yehvann Diouf 99, 60 Martin Ponsot, 77 Teddy Boulhendi 01
+D: 2 Ali Abdi 93, 5 Mohamed Abdelmonem 99, 27 Niels Nkounkou 00, 33 Antoine Mendy 04, 35 Xavier Mandza, 36 Alidu Seidu 00, 55 Youssouf Ndayishimiye 98, 64 Moïse Bombito 00, 84 Hamza Koutoune, 92 Jonathan Clauss 92
+M: 6 Hicham Boudaoui 99, 8 Morgan Sanson 94, 19 Laurent Abergel 93, 22 Issiaga Camara 05, 28 Axel Witsel 89, 34 Nassim Laarej, 39 Djibril Coulibaly 08, 87 Everton Pereira, 99 Salis Abdul Samed 00
+A: 7 Gauthier Hein 96, 9 Mohamed Amoura 00, 10 Sofiane Diop 00, 11 Elye Wahi 03, 21 Isak Jansson 02, 29 Nathan Ngoumou 00, 44 Zoumana Diallo
+*Rennes|Stade Rennais FC|Roazhon Park|29778
+G: 16 Nicolas Lemaître 97, 30 Brice Samba 94, 60 Kilian Belazzoug
+D: 4 Charlie Cresswell 02, 5 Gonçalo Oliveira, 14 Bryan Reynolds 01, 18 Aboubakar Nagida 05, 24 Anthony Rouault 01, 26 Quentin Merlin 02, 48 Abdelhamid Aït Boudlal 06
+M: 6 Djaoui Cissé 04, 10 Ludovic Blas 97, 17 Sebastian Szymański 99, 21 Valentin Rongier 94, 28 Adrien Thomasson 93, 45 Mahdi Camara 98, 65 Henrick Do Marcolino, 95 Przemysław Frankowski 95, Ayanda Sishuba 05
+A: 9 Esteban Lepaul 00, 11 Musa Al-Taamari 97, 12 Eliezer Mayenda 05, 22 Boulaye Dia 96, 35 Elías Legendre, 70 Arnaud Nordin 98, 90 Issa Soumaré 00
+*Napoli|SSC Napoli|Stadio Diego Armando Maradona|54726
+G: 1 Alex Meret 97, 12 Claudio Pugliese, 14 Nikita Contini 96, 32 Vanja Milinković-Savić 97
+D: 2 Costantino Favasuli 04, 4 Alessandro Buongiorno 99, 5 Benoît Badiashile 01, 13 Amir Rrahmani 94, 16 Rafa Marín 02, 17 Mathías Olivera 97, 22 Giovanni Di Lorenzo 93, 31 Sam Beukema 98, 35 Luca Marianucci 04, 37 Leonardo Spinazzola 93
+M: 6 Billy Gilmour 01, 8 Scott McTominay 96, 11 Kevin De Bruyne 91, 26 Antonio Vergara 03, 68 Stanislav Lobotka 94, 99 Frank Anguissa 95
+A: 7 David Neres 97, 19 Rasmus Højlund 03, 21 Matteo Politano 93, 23 Giovane 03, 27 Alisson Santos 02, 70 Noa Lang 99
+*Atalanta|Atalanta BC|Gewiss Stadium|
+G: 22 Thomas Pompei, 29 Marco Carnesecchi 00, 57 Marco Sportiello 92
+D: 3 Odilon Kossounou 01, 4 Isak Hien 99, 16 Raoul Bellanova 00, 23 Sead Kolašinac 93, 31 Thomas Kristensen 02, 40 Relja Obrić, 42 Giorgio Scalvini 03, 47 Lorenzo Bernasconi 03, 77 Davide Zappacosta 92
+M: 8 Mario Pašalić 95, 10 Lazar Samardžić 02, 13 Éderson 99, 17 Charles De Ketelaere 01, 19 Franck Kessié 96, 59 Nicola Zalewski 02, 70 Gianluca Gaetano 00, 99 Eljif Elmas 99
+A: 7 Kamaldeen Sulemana 02, 9 Gianluca Scamacca 99, 11 Jonathan Rowe 03, 18 Giacomo Raspadori 00, 90 Nikola Krstović 00
+*Fiorentina|ACF Fiorentina|Stadio Artemio Franchi|
+G: 19 Luca Lezzerini 95, 43 David de Gea 90, 53 Oliver Christensen 99
+D: 2 Dodô 98, 3 Radu Drăgușin 02, 5 Marin Pongračić 97, 6 Luca Ranieri 99, 17 João Mário 00, 20 Álex Jiménez 05, 21 Víctor Valdepeñas 06, 33 Viery 05, 65 Fabiano Parisi 00
+M: 4 Marco Brescianini 00, 14 Arthur Atta 03, 27 Cher Ndour 04, 42 Christ Inao Oulaï 06, 44 Nicolò Fagioli 01
+A: 23 Beto 98, 25 Alieu Njie 05, 28 Pedro Gonçalves 98, 29 Wilfried Gnonto 03, 30 Franco Mastantuono 07, 32 Mateo Pellegrino 01
+*Bayer Leverkusen|Bayer 04 Leverkusen|BayArena|30210
+G: 1 Mark Flekken 93, 28 Janis Blaswich 91, 36 Niklas Lomb 93
+D: 2 Facundo Medina 99, 3 Miguel Gutiérrez 01, 4 Jarell Quansah 03, 5 Loïc Badé 00, 12 Edmond Tapsoba 99, 15 Tim Oermann 03, 20 Guéla Doué 02
+M: 6 Equi Fernández 02, 7 Jonas Hofmann 92, 8 Robert Andrich 94, 18 Kennet Eichhorn 09, 24 Aleix García 97, 30 Ibrahim Maza 05, 42 Montrell Culbreath 07
+A: 9 Afonso Moreira 05, 10 Malik Tillman 02, 11 Martin Terrier 97, 14 Patrik Schick 96, 17 Lucas Vázquez 91, 19 Moussa Diaby 99, 22 Victor Boniface 00, 23 Nathan Tella 99, 29 Eliesse Ben Seghir 05, 35 Christian Kofane 06
+*Stuttgart|VfB Stuttgart|MHPArena|60058
+G: 1 Fabian Bredlow 95, 33 Marius Funk 96, 41 Dennis Seimen 05, 46 Stefan Drljača 99
+D: 2 Ameen Al-Dakhil 02, 3 Ramon Hendriks 01, 4 Josha Vagnoman 00, 7 Maximilian Mittelstädt 97, 14 Luca Jaquez 03, 20 Leonidas Stergiou 02, 22 Lorenz Assignon 00, 23 Dan-Axel Zagadou 99, 24 Jeff Chabot 98, 29 Finn Jeltsch 06
+M: 6 Angelo Stiller 01, 10 Chris Führich 98, 11 Bilal El Khannouss 04, 16 Atakan Karazor 96, 21 Grischa Prömel 95, 28 Nikolas Nartey 00, 39 Ertuğrul Yiğit, 47 Yanik Spalt
+A: 8 Tiago Tomás 02, 9 Ermedin Demirović 98, 17 Dženan Pejčinović 05, 18 Jamie Leweling 01, 26 Deniz Undav 96, 31 Justin Diehl 04, 43 Jarzinho Malanga 06, 44 Leo Sauer 05
+*Freiburg|SC Freiburg|Europa-Park Stadion|34700
+G: 1 Mio Backhaus 04, 21 Florian Müller 97, 24 Jannik Huth 94
+D: 3 Philipp Lienhart 96, 5 Anthony Jung 91, 17 Lukas Kübler 92, 27 Berkay Yılmaz 05, 28 Matthias Ginter 94, 29 Philipp Treu 00, 30 Christian Günter 93, 33 Jordy Makengo 01, 37 Max Rosenfelder 03, 43 Bruno Ogbus 05
+M: 6 Patrick Osterhage 00, 8 Maximilian Eggestein 96, 14 Yuito Suzuki 01, 16 Yannik Engelhardt 01, 19 Niklas Beste 99, 20 Rihito Yamamoto 01, 23 Florent Muslija 98, 32 Vincenzo Grifo 93, 39 Rouven Tarnutzer
+A: 7 Derry Scherhant 02, 9 Lucas Höler 94, 22 Cyriaque Irié 05, 31 Igor Matanović 03, 42 Keisuke Gotō 05
+*Werder Bremen|SV Werder Bremen|Weserstadion|42100
+G: 1 Karl Hein 02, 25 Markus Kolke 90, 30 Alexander Schlager 96, 37 Stefan Smarkalev
+D: 2 Olivier Deman 00, 3 Oskar Wójcik 03, 4 Niklas Stark 95, 5 Amos Pieper 98, 8 Mitchell Weiser 94, 13 Arthur 03, 16 Moussa N'Diaye 02, 27 Felix Agu 99, 32 Marco Friedl 98, 33 Mick Schmetgens, 35 Luca Höcker, 36 Mats Heitmann
+M: 6 Jens Stage 96, 14 Senne Lynen 99, 15 Ludovit Reis 00, 18 Eren Dinkçi 01, 20 Chuki 04, 23 Dariusz Stalmach 05, 28 Skelly Alvero 02, 34 Darwin Soylu, 44 Youri Regeer 03
+A: 9 Keke Topp 04, 10 Niclas Füllkrug 93, 11 Justin Njinmah 00, 17 Marco Grüll 98, 19 Kenny Quetant 06, 26 Cedric Itten 96, 29 Salim Musah 05, 38 Paul Erevbenagie
+*River Plate|Club Atlético River Plate|Estadio Monumental|85018
+G: 33 Ezequiel Centurión 97, 41 Santiago Beltrán 04
+D: 2 Tobías Ramírez 06, 3 Francisco Ortega 99, 5 Juan Carlos Portillo 00, 13 Lautaro Rivero 03, 20 Giovanni González 94, 21 Marcos Acuña 91, 28 Lucas Martínez Quarta 96, 29 Gonzalo Montiel 97, 30 Nicolás Otamendi 88, 31 Facundo González 06
+M: 6 Aníbal Moreno 99, 8 Mauro Arambarri 95, 15 Fausto Vera 00, 23 Thiago Almada 01, 24 Juan Cruz Meza 08, 25 Lautaro Pereyra 08, 26 Tomás Galván 00, 27 Santiago Espíndola, 44 Lucas Silva 07, 50 Tobías Andrada 07
+A: 9 Sebastián Driussi 96, 10 Ángel Correa 95, 18 Lucas Beltrán 01, 19 Rafael Santos Borré 95, 32 Agustín Ruberto 06
+*Racing Club|Racing Club de Avellaneda|Estadio Presidente Perón|
+G: 1 Francisco Gómez 99, 25 Facundo Cambeses 97, 30 Matías Tagliamonte 98
+D: 2 Matías Pérez 99, 3 Marco Di Césare 02, 4 Ezequiel Cannavo 02, 6 Marcos Rojo 90, 14 Juan Barinaga 00, 18 Alfonso Espino 92, 19 Ignacio Rodríguez 02, 23 Nazareno Colombo 99, 38 Mateo Martínez, 43 Gonzalo Escudero
+M: 5 Matías Kranevitter 93, 8 Alan Forneris, 10 Matko Miljević 01, 11 Matías Zaracho 98, 16 Ulises Ortegoza 97, 20 Gastón Lodico 98, 24 Adrián Fernández 04, 33 Leonel Pérez, 46 Alejandro Tello
+A: 7 Duván Vergara 96, 9 Adrián Martínez 92, 17 Tomás Conechny 98, 21 Valentín Carboni 05, 22 Elías Torres, 32 Lautaro Díaz 98
+*Independiente|Club Atlético Independiente|Estadio Libertadores de América|42069
+G: 1 Joaquín Blázquez 01, 77 Santiago Mele 97
+D: 2 Franco Calderón 98, 3 Jonathan De Irastorza, 4 Santiago Arias 92, 5 Nahuel Banegas 96, 13 Juan Fedorco 00, 22 Facundo Zabala 99, 29 Leonardo Godoy 95, 35 Juan Miguel Arrayago, 36 Sebastián Valdez
+M: 10 Luciano Cabral 95, 14 Lautaro Millán 05, 16 Mateo Pérez Curci, 23 Iván Marcone 88, 24 Josías Palais, 32 David Martínez, 37 Joel Medina, 40 Ignacio Malcorra 87
+A: 6 Chimy Ávila 94, 7 Santiago Montiel 00, 8 Maximiliano Meza 92, 9 Iván Morales 99, 11 Imanol Machuca 00, 19 Matías Abaldo 04, 20 Rodrigo Márquez, 34 Felipe Tempone
+*San Lorenzo|San Lorenzo de Almagro|Estadio Pedro Bidegain|47964
+G: 1 Mateo Clemente, 20 Facundo Altamirano 96, 25 José Devecchi 95
+D: 2 Danilo Arboleda 95, 3 Teo Rodríguez Pagano, 6 Mathías De Ritis, 16 Guzmán Corujo 96, 19 Emiliano Amor 95, 23 Gastón Hernández 98, 30 Nahuel Arias, 32 Ezequiel Herrera 03, 35 Alejo Córdoba, 36 Daniel Herrera, 42 Franco Lorenzón
+M: 5 Ignacio Perruzzi 05, 8 Manuel Insaurralde 99, 10 Facundo Gulli 05, 13 Juan Rattalino, 15 Mauricio Cardillo, 24 Nicolás Tripichio 96, 26 Gonzalo Abrego 00, 27 Martín Río 01, 38 Facundo Farías 02
+A: 7 Ezequiel Cerutti 92, 9 Alexis Cuello 00, 11 Matías Reali 97, 14 Agustín Ladstatter, 18 Diego Herazo 96, 21 Gustavo Del Prete 96, 22 Juan Álvarez 96, 28 Nahuel Barrios 98, 29 Rodrigo Auzmendi 01
+*Estudiantes|Estudiantes de La Plata|Estadio Jorge Luis Hirschi|
+G: 1 Fabricio Iacovich 02, 12 Rodrigo Borzone
+D: 4 Santiago Núñez 00, 13 Gastón Benedetti 01, 14 Leandro González Pírez 92, 15 Santiago Arzamendia 98, 20 Eric Meza 99, 24 Tomás Palacios 03, 26 Ramiro Funes Mori 91, 35 Valente Pierani 05, 36 Joaquín Pereyra, 40 Eros Mancuso 99
+M: 7 José Sosa 85, 8 Gabriel Neves 97, 21 Ezequiel Piovi 92, 22 Alexis Castro 94, 31 Baltasar Rodríguez 03, 34 Miguel Monsalve 04, 39 Jalil Elías 96, 52 Bautista Kociubinski 01
+A: 9 Guido Carrillo 91, 10 Tiago Palacios 01, 17 Joaquín Tobio Burgos 01, 18 Edwuin Cetré 98, 19 Adolfo Gaich 99, 27 Lucas Alario 92, 28 Brian Aguirre 03, 29 Fabricio Pérez 06, 32 Joaquín Correa 94
+*Vélez Sarsfield|Club Atlético Vélez Sarsfield|Estadio José Amalfitani|
+G: 1 Tomás Marchiori 95, 25 Facundo Sanguinetti, 33 Franco Villalba, 34 Álvaro Busso
+D: 2 Emanuel Mammana 96, 3 Elías Gómez 94, 4 Joaquín García 01, 16 Lisandro Magallán 93, 18 Simón Escobar, 19 Leo Cristaldo, 21 Jano Gordon 05, 32 Thiago Silvero
+M: 5 Claudio Baeza 93, 8 Lucas Robertone 97, 22 Manuel Lanzini 93, 29 Rodrigo Aliendro 91, 35 Matías Arias, 48 Luca Feler
+A: 15 Dilan Godoy, 17 Álex Verón, 28 Simón Prima, 37 Juan Cruz Policella, 39 Thiago Aguirre, 77 Ronaldo Martínez 96
+*Athletic Club|Athletic Club (MG)|Arena Unimed|
+G: Eduardo Freire, Glauco, Luan Polli 93, Tony Batista
+D: Jhonatan Silva, Jhan Pool Torres, Lucas Belezi 02, Philipe Sampaio 94, Sidimar 92, Diogo Batista 03, Douglas Pelé 99, Enzo Santos, Felipe Vieira, Marcelo Henrique, Zeca 94
+M: Alexandre Pena, Felipe Negrucci 04, Fabrício Isidoro 92, Yago Santos, Assis, Gian Cabezas, Gustavinho 01, João Miguel, Jota, Kauan Lindes, Kauan Rodrigues 05, Pedro Oliveira 98
+A: Bruninho, Yarlen 05, Dixon Vera, Carlinhos 97, Max 02, Wilinton Aponzá 00, Ronaldo Tavares 97, Gustavão
+*Atlético-GO|Atlético Clube Goianiense|Antônio Accioly|12500
+G: Léo Rosa, Paulo Henrique, Paulo Vítor 88, Vladimir 89, Yuri
+D: Adriano Martins 97, Junior Barreto, Matheus Bebeto, Natã Felipe, Tito, Ewerthon 00, Felipe Guimarães, Guilherme Lopes 02, Gustavo Daniel, Jampierre, Kauã Henrique, Yuri Silva 96, Warley 99
+M: Cristiano 00, Daniel Peixoto, Geovane 89, Henrique Freitas, Klebert, Leandro Vilela 95, Netinho 97, David Terans 94, Guilherme Marques 91
+A: Brenno, Bruno José 98, Gabriel Paé, Geovany Soares, Gustavo Coutinho 99, Gustavo Maia 01, João Pedro 96, Léo Tocantins, Marrony 99, Matheusinho 98
+*Avaí|Avaí FC|Ressacada|17800
+G: 1 Thiago Rodrigues 88, 21 Otávio Passos
+D: 2 Wallison, 3 Allyson 90, 4 Gabriel Simples, 15 Guilherme Aquino, 35 Pedrão 04, 40 Reynaldo 97, 56 William, 66 Mateus Quaresma 96
+M: 5 Romildo Del Piage, 8 Luiz Henrique 99, 14 Daniel Penha 98, 18 Hyan 04, 27 Pedro Cuiabá, 37 Rildo 00, 95 Wenderson
+A: 7 Léo Chú 00, 9 Léo Gamalho 86, 11 Felipe Vizeu 97, 17 Juan Rocha, 19 Caio Suassuna, 20 Isaías, 23 Gabriel Cipriano, 59 Filipinho, 70 Gaspar 02, 90 Kevin
+*Botafogo-SP|Botafogo Futebol Clube (SP)|Santa Cruz|
+G: 1 Victor Souza 92, 12 Jordan 98
+D: 2 Jonathan 92, 4 Gustavo Vilar 01, 13 Wallace 94, 14 Carlos Eduardo 01, 18 Henrique Teles, 22 Gabriel Inocêncio 95, 27 Darlan, 31 Pedrinho, 34 Badaró, Iván Alvariño 01, Heron, Reverson 97
+M: 8 Everton Morelli 97, 10 Rafael Gava 93, 19 Erik Rebello, 20 Yuri Felipe, 29 Thiaguinho, Felipe Penha, Gustavo Barreto 95, Mateus Mineiro
+A: 9 Hygor 92, 21 Jadson 05, 23 Wesley Santos, 30 Zé Hugo 99, Bruno José 00, Derek 97, Iago Morais
+*Ceará|Ceará Sporting Club|Arena Castelão|63903
+G: 52 Igor Bohn 96, Luan Polli 93
+D: 2 Rafael Ramos 95, 3 Thalisson, 4 Luizão 92, 12 Sanchez, 18 Júlio César 03, 19 Stanley Boateng, 33 Éder 95, 60 Enzo Lodovico, 63 Pedro Gilmar, 71 Gabriel Rocha, Kauê Leonardo, Kaique Rocha 01, Miranda 00, Marlon 94, Rodrigo Ferreira 95
+M: 7 Giovanni Pavani 96, 8 Matheus Araújo 02, 10 Lucas Mugni 92, 25 Vinicius Zanocelo 01, 29 Vina 91, 81 João Gabriel, Alejandro García 01, Lucas Marques 95
+A: 9 Carlinhos 97, 11 Nicolás Ferreira 02, 16 Rian Santana, 73 Saulo Mineiro 97, 77 Lenny Lobato 01, 90 Kauã Ziegler, Berto 96, Nicolas Careca 97
+*CRB|Clube de Regatas Brasil|Rei Pelé|
+G: 1 Vitor Caetano 98, 23 Fábio Henrique
+D: 22 Bressan 93, 33 Lyncon 05, 44 Henri 02, 77 Léo Campos, Léo Maia, Raí Lopes, Riquelme 02
+M: 8 Crystopher, 18 Geovane 99, 21 Pedro Castro 93, 26 Estêvão 02, 45 Patrick de Lucca 00, 50 Luizão 98, Anderson Dias, Breno 00, Caio Matheus, Robert Santos
+A: 9 João Neto 03, 11 Guilherme Pato 01, 19 Luiz Phellype 93, 20 Vinícius Nunes, 28 Mikael 99, 97 Dadá Belmonte 97, Carlos Hernández, Diego Gonçalves 94
+*Criciúma|Criciúma Esporte Clube|Heriberto Hülse|19300
+G: 1 Alisson 95, 32 Airton 94, 70 Pedro Santos, 73 Kauã Moroso
+D: 3 Rodrigo 87, 4 Luciano Castán 89, 6 Marcinho 96, 30 Octávio Henrique, 31 Hiago Alves, 34 Bruno Alves 91, 43 Ruan Carvalho, 47 Rômulo Júnior 04, 97 Willean Lepo 97, Douglas Teixeira
+M: 5 Eduardo 97, 7 Fellipe Mateus 91, 8 Gui Lobo, 41 Jean Irmer 94, 50 Thiaguinho, 91 Rómulo Otero 92, Paulo Vitor 04
+A: 10 Jhonata Robert 99, 13 Waguininho 90, 19 Thales, 21 João Carlos 88, 33 Yuri Tanque 98, 88 Cauê 02
+*Cuiabá|Cuiabá Esporte Clube|Arena Pantanal|44000
+G: 1 João Carlos 88, 12 Gustavo Busatto 90, 31 Marcelo Carné 90, 34 Jean Carlos
+D: 2 Igor Inocêncio 03, 4 Vitor Mendes 99, 13 João Basso 97, 14 Eric Melo 00, 36 Lorenzo, 37 Raylan, 59 Tarcísio, 91 Luis Soares
+M: 5 Calebe, 8 Pepê 98, 20 David Miguel 05, 23 Marcos Júnior 95, 30 Raul 96, 53 Weverson, 70 Wesley Dias 99, 97 Luiz Otávio 97
+A: 7 Ramon, 11 Eliel 03, 27 Rodrigo Rodrigues 96, 29 Vinícius Peixoto, 41 Kauan Cristtyan, 77 Jean Dias 90, 90 Fábio Gomes 97, 96 Pedro Henrique 96
+*Fortaleza|Fortaleza Esporte Clube|Arena Castelão|63903
+G: 1 João Ricardo 88, 15 Magrão 00, 25 Vinícius Silvestre 94, 41 Cássio
+D: 3 Lucas Gazal 99, 4 Luan Freitas 01, 6 Tomás Cardona 95, 12 Kaio Henrique, 13 Maurício Mucuri, 18 Gabriel Fuentes 97, 22 Maílton 98, 23 Neris 92, 28 Paulinho 05, 33 Kauã Rocha, 34 Bastos 91
+M: 5 Pierre 02, 8 Ronald 03, 10 Lucas Crispim 94, 19 Lucas Emanoel, 21 Juan Cantillo, 29 Rodrigo Santos 01, 35 Bruninho, 37 Ryan 03, 38 Lucca Prior, 88 Lucas Sasha 90, Kauan Rodrigues 05, Pablo Roberto 99
+A: 9 Juan Miritello 99, 11 Vitinho 01, 16 Pedro Henrique 90, 17 Nathan Fogaça 99, 32 Luiz Fernando 96, Allanzinho 00
+*Goiás|Goiás Esporte Clube|Serrinha|16500
+G: 41 Ezequiel Ribeiro
+D: 2 Rodrigo Soares 92, 4 Ramon Menezes 95, 6 Nicolas Vichiatto 98, 25 Luisão 03, 29 Murilo Câmara, 63 Marcos Vinícius 97, 66 Danilo Cunha, Moraes Júnior 86
+M: 8 Juninho 87, 10 Jean Lucas 95, 28 Gegê 94, 35 Lucas Rodrigues 07, 55 Baldória
+A: 11 Felipe Clemente, 17 Pedrinho, 18 Cadu 04, 21 Jean Carlos 05, 27 Wellington Rato 92, 40 Kadu Sousa, 77 Halerrandrio
+*Juventude|Esporte Clube Juventude|Alfredo Jaconi|19924
+G: 12 Pedro Rocha 98, 21 Ruan Carneiro 97, 31 Zé Henrique, 93 Jandrei 93
+D: 2 Raí Ramos 94, 3 Titi 88, 4 Messias 94, 6 Wadson, 13 Aderlan 90, 16 Diogo Barbosa 92, 34 Rodrigo Sam 95, 36 Kauã Costa, 43 Bernardo 05, 47 Marcos Paulo Lima 03, 97 Gabriel Pinheiro 97
+M: 29 Gabriel Pires 93, 53 Kaynan, 75 Raí Silva 02, Vitor Bueno 94, Edenilson 89
+A: 9 Alan Kardec 89, 10 Marcos Paulo Costa 01, 20 Allanzinho 00, 25 Alisson Safira 95, 72 Lucas Alves 02, Carlinhos, Thiaguinho 01
+*Londrina|Londrina Esporte Clube|Estádio do Café|
+G: 1 Luan Ribeiro, 12 Zanella, 30 Maurício Kozlinski 91
+D: 2 Nino Paraíba 86, 4 Wallace 87, 6 Rafael Monteiro, 13 André Dhominique, 15 Gabriel Lacerda 99, 22 Artur 94, 33 Kevyn Lucas, 34 Heron, 44 Caio, Weverton 99
+M: 3 Victor Feitosa, 5 Tárik 93, 8 Lucas Marques 95, 17 André Cardoso, 18 Juninho, 20 João Vitor 98, 32 João Tavares, 38 Geovane Meurer, 55 Chumbinho 03, 57 Cainã, 96 Thalis, Fabiano
+A: 7 Vitinho Mota, 9 Gilberto 89, 11 Pablo Dyego 94, 21 Fellipinho, 23 William Pottker 93, 27 Guilherme Cachoeira 99, 28 Caio Maia, 28 Raí Nascimento 98, 29 Herbert, 77 Guilherme Portuga, 99 Igor Bahia, João Andrade
+*Náutico|Clube Náutico Capibaribe|Estádio dos Aflitos|
+G: 1 Muriel 87, Renan Bragança 97
+D: 2 Arnaldo 92, 3 Betão, 6 Ryan Carlos 02, 13 Índio, 14 Matheus Ribeiro 93, 23 Igor Fernandes 92, 25 Mateus Silva, 27 Luiz Felipe, 60 Luiz Paulo, João Victor, Yan Souto 01, Zeca 94
+M: 5 Auremir 91, 8 Wenderson 98, 10 Jean Carlos 92, 15 Léo Oliveira, 22 Patricio Núñez, 41 Samuel, 48 Guilherme, 88 Caio Soares, André Lima
+A: 7 Vinícius 93, 11 Victor Andrade 95, 16 Luiz Claudio, 19 Kauã Maranhão, 29 Júnior Todinho 93, 72 Derek 97, 78 Danielzinho, Caio Dantas 93, Lucas Rian, Paulinho 02, Ronald 97
+*Novorizontino|Grêmio Novorizontino|Jorge Ismael de Biasi|
+G: 12 João Scapin, 31 César Augusto 95, 93 Jordi 93
+D: 2 Madson 92, 4 Patrick 99, 5 Sander 90, 14 Eduardo Brock 91, 24 Jhilmar Lora 00, 26 Gabriel Bahia 98, 78 Arthur Barbosa, Jefferson Maciel, Kauan Alemão, Lucas Ribeiro 99, Marcelo Hermes 95
+M: 6 Luís Oyama 97, 15 Tavinho, 17 Matheus Bianqui 98, 18 Léo Naldi 01, 19 Diego Galo 05, 35 Hector, 36 Miguel Contiero, 50 Juninho 01, Neto Moura 96
+A: 7 Ronald Barcellos 01, 9 Carlão 92, 41 Reidiney, 77 Hélio Borges 00, Carlos Eduardo 96, Pedro Perotti 97, Vinícius 93
+*Operário-PR|Operário Ferroviário Esporte Clube|Germano Krüger|10632
+G: 1 Elias Curzel 95, 12 Talles, 33 Vagner 86, 41 Diego Monteiro
+D: 2 Mikael Doka 99, 4 William Klaus 94, 17 Nicolas Schulz, 22 José Cuenú 95, 23 João Gabriel, 26 Maguinho 92, 27 Gabriel Feliciano, 34 Renan Gustavo, 43 Joseph, Jhan Pool Torres
+M: 5 Índio, 10 Gabriel Boschilia 96, 20 Vinícius Diniz, 28 Dudu Mosconi, 30 Pedro Vilhena 91, 32 Charles Raphael, 39 Matheus Trindade 96, Marlon 90, Raynan
+A: 7 Ángel Torres 00, 9 Vinícius Mingotti 00, 11 Aylon 92, 29 Edwin Torres 97, 77 Maxwell 95, 92 Pablo 92, Udeh Clinton, Rodrigo Rodrigues 96
+*Ponte Preta|Associação Atlética Ponte Preta|Moisés Lucarelli|19728
+G: 1 Guilherme Viana, 30 Vinicius Ferrari, José Luiz
+D: 2 Júlio 07, 3 Lucas Cunha 97, 4 Diego Leão, 6 Jota, 14 Danilo Barcelos 91, 23 Sergio Palacios 99, 32 Kevyson 04, 44 Gustavo Almeida, Guilherme Martins
+M: 5 Rodrigo Souza 87, 8 André Lima 00, 10 Élvis 90, 17 Miguel Morais, 20 Murilo Cavalcante, 35 Gustavo Telles
+A: 7 Emanuell Ferreira, 9 Brandão, 19 Jonathan Cafú 91, 21 Vitor Ribeiro, Danilo Peu
+*São Bernardo|São Bernardo FC|Primeiro de Maio|
+G: 1 Alex Alves 86, 12 Júnior Oliveira, 22 Léo Lang 98
+D: 3 Hélder Maciel, 16 Jota, 44 Caio Garcez, 97 Augusto, Diogo Batista 03, Enzo Santos
+M: 8 Foguinho 92, 14 Lucas Lima 00, 17 Romisson, 32 Rodrigo Andrade 97
+A: 37 Daniel Davi, Alef Manga 94, Pedro Lucas
+*Sport|Sport Club do Recife|Ilha do Retiro|
+G: 12 Denis 87, 21 Brenno 99, 26 Thiago Couto 99, 42 Adriano
+D: 3 Marcelo Ajul, 27 Claudinho 00, 28 Habraão 04, 33 Kayky Almeida 05, 60 Felipinho 97, 63 Patrick, 66 Rafinha, 68 Augusto Pucci, 96 Edson Lucas
+M: 6 Biel 02, 8 Juan Alano 96, 15 Murilo Rhikman 04, 29 Willian Oliveira 93, 47 Fábio Matheus 03, 54 Adriel, 80 Kervin Andrade 05, 88 Fernando Sobral 94
+A: 19 Neto Pessoa 94, 20 Diego Hernández 00, 30 Chrystian Barletta 01, 31 Marlon Douglas 97
+*Vila Nova|Vila Nova Futebol Clube|Onésio Brasileiro Alvarenga|
+G: 1 Helton Leite 90, 29 Dalberson 97, 30 Gabriel Átila
+D: 3 Tiago Pagnussat 90, 4 Douglas Mendes 04, 6 Higor Luiz, 13 Willian Formiga 95, Breno Bora, César Martins 92, Lucas Rodrigues, Eduardo Ribeiro, Rafael Santos 98
+M: 5 João Vieira 97, 8 Willian Maranhão 95, 10 Marquinhos Gabriel 90, 15 Dudu 01, 21 Higor Meritão 94, 31 Dodô 94, Lourenço 97
+A: 11 Ryan, 17 Everton Galdino 97, 49 Dellatorre 92, André Luis 94, Fabinho 99, Kaká
+*América-MG|América Futebol Clube (MG)|Estádio Raimundo Sampaio|23018
+G: 27 Cássio, 52 Ítalo Brito
+D: 2 Emerson Santos 95, 3 Luca Sosa 94, 4 Rafa Barcelos, 13 Heitor, 25 Tobias Ostchega, 26 Manoel 90, 31 Fábio, 44 Thallyson
+M: 5 Fernando Elizari 91, 6 Gabriel Domingos, 8 Felipe Amaral 03, 16 Alê 90, 55 Otávio Gonçalves, 97 Val Soares
+A: 17 Gonzalo Mastriani 93, 20 Paulo Victor, 77 Matías Segovia 03, 99 Marcelo Maçola
+*Vitória SC|Vitória S.C.|Estádio D. Afonso Henriques|30029
+G: 22 Juan Castillo 00, 48 Oliwier Zych 04, 98 Lucas Furtado
+D: 2 Miguel Maga 02, 4 Óscar Rivas 00, 5 Ahmed Sidibé 02, 13 João Mendes 00, 15 Yeimar Mosquera, 21 Toni Borevković 97, 23 Tony Strata 04, 28 Thiago Balieiro 04, 82 Francisco Dias
+M: 6 Matija Mitrović, 8 Gonçalo Nogueira, 10 Alan 00, 16 Beni Mukendi 02, 17 Miguel Nogueira, 19 Victor Andersson, 20 Samu 96, 35 Fabio Blanco 04, 44 Lohann Doucet 02, 45 Marco Cruz 04, 56 Santiago Verdi, 80 Rica Rocha
+A: 7 Oumar Camara 07, 9 Arnel Jakupović 98, 11 Gustavo Silva 99, 18 Telmo Arcanjo 01, 24 Alioune Ndoye 01, 29 Patrick Ouotro
+*Barcelona SC|Barcelona S.C.|Estadio Monumental Banco Pichincha|59283
+G: 1 José Contreras 94, 13 José Luis Angulo, 22 José Gabriel Cevallos
+D: 4 Gustavo Vallecilla 99, 6 Aníbal Chalá 96, 14 Alex Rangel, 15 Jonathan Perlaza 97, 18 Bryan Carabalí 97, 26 Byron Castillo 98, 27 Willian Vargas, 33 Javier Báez, 44 Jhonnier Chalá
+M: 10 Damián Díaz 86, 23 Tomás Martínez 95, 28 Jhonny Quiñónez 98, 29 Jordan Medina, 32 Matías Lugo, 35 Jefferson Intriago 96, 50 Johan García
+A: 7 Erick Mendoza, 8 Sergio Díaz 98, 9 Darío Benedetto 90, 11 Tomás Rodríguez 99, 16 Luis Cano, 21 Héctor Villalba 94, 25 Ronald Perlaza, 51 Jefferson Wila, 63 Klever Caicedo, 70 Marcos Mejía, 77 Yordi Vernaza, 93 Eduardo Esterilla

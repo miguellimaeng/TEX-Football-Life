@@ -2,8 +2,9 @@
   "name": "tex-football-life",
   "private": true,
   "scripts": {
+    "build:squads": "node scripts/build-squads.cjs",
     "build:legacy": "node scripts/build-legacy.cjs",
-    "build": "node scripts/build-legacy.cjs && node scripts/package-site.cjs"
+    "build": "node scripts/build-squads.cjs && node scripts/build-legacy.cjs && node scripts/package-site.cjs"
   },
   "devDependencies": {
     "@babel/core": "7.26.10",
