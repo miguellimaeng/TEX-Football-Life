@@ -7,7 +7,7 @@ try{await p.goto('http://127.0.0.1:'+server.address().port+'/');await p.waitForF
 /* troca no elenco com dois toques */
 const sw=await p.evaluate(()=>{const q=[...document.querySelectorAll('#quick151 .pl151')],m=management,out=m.roster.find(x=>x.starter&&x.pos==='MEI'),inn=m.roster.find(x=>!x.starter&&x.pos==='MEI'&&available131(x)),hit=n=>[...document.querySelectorAll('#quick151 .pl151')].find(b=>b.querySelector('b').firstChild.data===n).click();hit(out.name);hit(inn.name);return [inn.starter,out.starter,validLineup(m,m.roster.filter(x=>x.starter))]});assert.deepEqual(sw,[true,false,true]);
 const out={n:0,cups:0,bad:[],years:[],heap:[]};const cdp=await c.newCDPSession(p);
-for(let k=0;k<80&&out.years.length<2;k++){const z=await p.evaluate(k=>{const bad=[];let cups=0,done=null;const m=management,y=m.year,round=m.round;for(let q=0;q<9;q++){if(!dueCups(m)[0])break;playDueCup();cups++}
+for(let k=0;k<80&&out.years.length<2;k++){const z=await p.evaluate(k=>{const bad=[];let cups=0,done=null;management.boardConfidence=90;const m=management,y=m.year,round=m.round;for(let q=0;q<9;q++){if(!dueCups(m)[0])break;playDueCup();cups++}
 open151();if(!m.live)return {bad:['não abriu '+y+'/'+round+' '+(m.log||[])[0]]};stop151();
 /* metade pelo relógio, metade no pulo */
 if(k%2){for(let i=0;i<200&&!R151.done;i++){R151.running=true;tick151();clearTimeout(R151.timer)}}else skip151();
