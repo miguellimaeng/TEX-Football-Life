@@ -1,0 +1,20 @@
+/* Rodada ao vivo: gols revelados = resultados gravados, tabela ao vivo = tabela oficial, artilharia = soma dos gols, em 2 temporadas. */
+const http=require('http'),fs=require('fs'),path=require('path'),assert=require('assert/strict'),{chromium}=require('playwright');
+const root=path.resolve(__dirname,'..','dist'),types={'.html':'text/html','.js':'text/javascript','.json':'application/json','.svg':'image/svg+xml','.png':'image/png'};
+const server=http.createServer((q,r)=>{let u=decodeURIComponent(q.url.split('?')[0]);if(u.endsWith('/'))u+='index.html';fs.readFile(path.join(root,u),(e,d)=>{if(e){r.writeHead(404);r.end();return}r.writeHead(200,{'Content-Type':types[path.extname(u)]||'application/octet-stream'});r.end(d)})});
+(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const b=await chromium.launch(),c=await b.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),p=await c.newPage(),er=[];p.on('pageerror',e=>er.push(e.stack||e.message));p.on('dialog',d=>d.accept());
+try{await p.goto('http://127.0.0.1:'+server.address().port+'/');await p.waitForFunction(()=>window.TEX_ALL_DATA_READY===true);await p.click('#modeCoach');await p.selectOption('#managerLeagueSelect',process.env.L||'BR-1');await p.selectOption('#managerClubSelect',process.env.C||'Flamengo');await p.click('#startNewManagement');
+/* troca no elenco com dois toques */
+const sw=await p.evaluate(()=>{const q=[...document.querySelectorAll('#quick151 .pl151')],m=management,out=m.roster.find(x=>x.starter&&x.pos==='MEI'),inn=m.roster.find(x=>!x.starter&&x.pos==='MEI'&&available131(x)),hit=n=>[...document.querySelectorAll('#quick151 .pl151')].find(b=>b.querySelector('b').firstChild.data===n).click();hit(out.name);hit(inn.name);return [inn.starter,out.starter,validLineup(m,m.roster.filter(x=>x.starter))]});assert.deepEqual(sw,[true,false,true]);
+const out={n:0,cups:0,bad:[],years:[],heap:[]};const cdp=await c.newCDPSession(p);
+for(let k=0;k<80&&out.years.length<2;k++){const z=await p.evaluate(k=>{const bad=[];let cups=0,done=null;const m=management,y=m.year,round=m.round;for(let q=0;q<9;q++){if(!dueCups(m)[0])break;cup151();cups++}
+open151();if(!m.live)return {bad:['não abriu '+y+'/'+round+' '+(m.log||[])[0]]};stop151();
+/* metade pelo relógio, metade no pulo */
+if(k%2){for(let i=0;i<200&&!R151.done;i++){R151.running=true;tick151();clearTimeout(R151.timer)}}else skip151();
+const t=R151.l.tl151;if(m.live)bad.push('não terminou '+round);for(const x of m.roundResults){const i=t.games.findIndex(g=>g.home===x.home&&g.away===x.away);if(i<0){bad.push('jogo sem par '+round);continue}const s=score151(t,i);if(s[0]!==x.hg||s[1]!==x.ag)bad.push('placar '+y+'/'+round+' '+x.home+' '+s+' real '+x.hg+','+x.ag)}
+if(m.year===y){if(JSON.stringify(table151())!==JSON.stringify(manageRank(m)))bad.push('tabela '+y+'/'+round);const g=Object.values(m.scorers151.g).reduce((a,b)=>a+b,0),all=Object.values(m.league).reduce((a,b)=>a+b.gf,0);if(g!==all)bad.push('artilharia '+g+' x '+all)}else done={y,rodadas:round+1,top:Object.values(m.scorers151.g).sort((a,b)=>b-a).slice(0,3),forca:Math.round(m.roster.reduce((a,b)=>a+b.ov,0)/m.roster.length)};close151();return {bad,cups,done,sai:m.dismissed}},k);
+out.n++;out.cups+=z.cups||0;out.bad.push(...z.bad);if(z.done)out.years.push(z.done);if(z.bad.length>8||z.sai)break;if(k%15===0){await cdp.send('HeapProfiler.collectGarbage');const h=await cdp.send('Performance.enable').then(()=>cdp.send('Performance.getMetrics'));const v=n=>h.metrics.find(x=>x.name===n).value;out.heap.push([Math.round(v('JSHeapUsedSize')/1e6),v('Nodes')])}}
+console.log(JSON.stringify(out));assert.deepEqual(out.bad,[]);assert.equal(out.years.length,2);
+/* presidente assiste, não mexe */
+await p.selectOption('#role','president').catch(()=>{});await p.evaluate(()=>{if(management.live)return;open151();stop151();R151.tab='team';draw151()});if(await p.evaluate(()=>$('role').value!=='coach'))assert.equal(await p.locator('.round151 .pl151:not([disabled])').count(),0);
+assert.deepEqual(er,[]);console.log('PASS rodada ao vivo')}finally{await b.close();server.close()}})().catch(e=>{console.error(e);process.exit(1)});
